@@ -1,0 +1,9 @@
+node_modules/
+dist/
+planning/screenshots/
+planning/*.md
+planning/REDESIGN_RESULT.json
+planning/FINAL_PUBLIC_ROUTES.json
+planning/rix-specification-evidence.json
+planning/__pycache__/
+.DS_Store

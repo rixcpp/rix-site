@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "source_language": "en",
+  "records": [
+    {
+      "en_route": "/news/",
+      "future_fr_route": "/fr/news/",
+      "source": "content/en/news.md",
+      "source_sha256": "b8c5fbc652f45fd99e86f21146a3ef54e37a3ccbd390235ba2b4f143078bf5a6",
+      "heading_anchors": [
+        "news"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "en_route": "/news/introducing-rix/",
+      "future_fr_route": "/fr/news/introducing-rix/",
+      "source": "content/en/news/introducing-rix.md",
+      "source_sha256": "e38e1de6c1711e15163b764b5056540af660b3f10e58abc3e792f2b6b2b0a840",
+      "heading_anchors": [
+        "introducing-rix",
+        "why-rix-is-separate-from-vix",
+        "framework-libraries-and-community"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "en_route": "/news/rix-framework-0-1-0/",
+      "future_fr_route": "/fr/news/rix-framework-0-1-0/",
+      "source": "content/en/news/rix-framework-0-1-0.md",
+      "source_sha256": "0d24ce04852b41ca2bd3aeffddc96513306617bdde7b601e35aa2a73c6f44bbd",
+      "heading_anchors": [
+        "rix-framework-0-1-0-released",
+        "the-initial-application-interface",
+        "add-the-package",
+        "release-boundaries"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "en_route": "/news/building-vix-registry-with-rix/",
+      "future_fr_route": "/fr/news/building-vix-registry-with-rix/",
+      "source": "content/en/news/building-vix-registry-with-rix.md",
+      "source_sha256": "7acfb66971238ac787e6dfd2f12e651eac7f7f3e7b833d0e1e4b397d51dd60f6",
+      "heading_anchors": [
+        "building-vix-registry-with-rix",
+        "from-endpoint-to-operation",
+        "operating-the-server"
+      ],
+      "translation_status": "pending"
+    }
+  ]
+}

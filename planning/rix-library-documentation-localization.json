@@ -1,0 +1,4084 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/",
+      "future_fr_route": "/fr/libraries/csv/docs/",
+      "source": "content/en/csv-docs.md",
+      "source_sha256": "22de281882a9150998c102c6f9f1ae42993b9985f4d8503095ad412ac0fa33d3",
+      "heading_anchors": [
+        "csv-documentation",
+        "guides"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/configuration/",
+      "future_fr_route": "/fr/libraries/csv/docs/configuration/",
+      "source": "content/en/libraries/csv/docs/configuration/index.md",
+      "source_sha256": "4aa585253fbc21edfa98c83a121741c9dd2729e89a68bfb689ef061b71c37872",
+      "heading_anchors": [
+        "parser-and-writer-configuration"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/data-model/",
+      "future_fr_route": "/fr/libraries/csv/docs/data-model/",
+      "source": "content/en/libraries/csv/docs/data-model/index.md",
+      "source_sha256": "8cb58b55c5af3c23124d9111d0afa8b71a6e92d30a0eca2232f495f20ecd67a7",
+      "heading_anchors": [
+        "rows-and-tables"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/dialect-detection/",
+      "future_fr_route": "/fr/libraries/csv/docs/dialect-detection/",
+      "source": "content/en/libraries/csv/docs/dialect-detection/index.md",
+      "source_sha256": "d95ebf0ff8dd11ac56ea21d67adf6c74bdc9df6936077899630bcd598d1384e2",
+      "heading_anchors": [
+        "dialect-detection"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/dictionaries/",
+      "future_fr_route": "/fr/libraries/csv/docs/dictionaries/",
+      "source": "content/en/libraries/csv/docs/dictionaries/index.md",
+      "source_sha256": "0f927816111850012dbeb33a8c2634b86eb425bb7a9bbf3753e1b27abddb912c",
+      "heading_anchors": [
+        "dictionary-interfaces"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/encoding/",
+      "future_fr_route": "/fr/libraries/csv/docs/encoding/",
+      "source": "content/en/libraries/csv/docs/encoding/index.md",
+      "source_sha256": "aaab86254a2882e85b366b9712b56cc7d9a6b813d9aab4c89429be34dd753119",
+      "heading_anchors": [
+        "encoding-and-bytes"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/error-handling/",
+      "future_fr_route": "/fr/libraries/csv/docs/error-handling/",
+      "source": "content/en/libraries/csv/docs/error-handling/index.md",
+      "source_sha256": "ed4da27f2f73b55e16611f7ee08d47aa8957cc9c23007543ed8bc6e31231a271",
+      "heading_anchors": [
+        "csv-errors"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/files-and-streams/",
+      "future_fr_route": "/fr/libraries/csv/docs/files-and-streams/",
+      "source": "content/en/libraries/csv/docs/files-and-streams/index.md",
+      "source_sha256": "a39d8b0fdfd51dfcb28ac919d587e02de5a9453ed1acc4d34cc7a748a3ec3465",
+      "heading_anchors": [
+        "files-and-standard-streams"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/getting-started/",
+      "future_fr_route": "/fr/libraries/csv/docs/getting-started/",
+      "source": "content/en/libraries/csv/docs/getting-started/index.md",
+      "source_sha256": "1f2a47dfb1645f8654c8ed1847e23dc9e41cc9d72a74d84ef50f516d88cda9a7",
+      "heading_anchors": [
+        "first-csv-program"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/guarantees-and-limitations/",
+      "future_fr_route": "/fr/libraries/csv/docs/guarantees-and-limitations/",
+      "source": "content/en/libraries/csv/docs/guarantees-and-limitations/index.md",
+      "source_sha256": "2a89974303158ce6e2c42c8a75e3805b52b738b73f7278c1b1c9165b0ea408b8",
+      "heading_anchors": [
+        "csv-compatibility-and-limitations"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/installation/",
+      "future_fr_route": "/fr/libraries/csv/docs/installation/",
+      "source": "content/en/libraries/csv/docs/installation/index.md",
+      "source_sha256": "93441e64f32be3cbc0f58dba36af03c07a93b6e0f332473c3b8a85ac6b8aa95d",
+      "heading_anchors": [
+        "install-csv"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/line-endings/",
+      "future_fr_route": "/fr/libraries/csv/docs/line-endings/",
+      "source": "content/en/libraries/csv/docs/line-endings/index.md",
+      "source_sha256": "51080ce92b2ca3c102e57830201b6aa510912fe3085a7e4fff6525bcabea65d4",
+      "heading_anchors": [
+        "line-endings"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/memory-and-security/",
+      "future_fr_route": "/fr/libraries/csv/docs/memory-and-security/",
+      "source": "content/en/libraries/csv/docs/memory-and-security/index.md",
+      "source_sha256": "e0b38822da422550bac47915b4301ecef5d4875d31dbdfc9612e5992b7719de3",
+      "heading_anchors": [
+        "memory-and-security"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/named-columns/",
+      "future_fr_route": "/fr/libraries/csv/docs/named-columns/",
+      "source": "content/en/libraries/csv/docs/named-columns/index.md",
+      "source_sha256": "31260b2df4e856a1430443af503b95e711af32528446943f0b3dd7b24bbcddc8",
+      "heading_anchors": [
+        "named-columns"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/parsing/",
+      "future_fr_route": "/fr/libraries/csv/docs/parsing/",
+      "source": "content/en/libraries/csv/docs/parsing/index.md",
+      "source_sha256": "6b076d7b73acae3085265c748cbd2344262d05a9dcafd1e58ecd66d3be1d4b33",
+      "heading_anchors": [
+        "parsing"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/quoting-and-delimiters/",
+      "future_fr_route": "/fr/libraries/csv/docs/quoting-and-delimiters/",
+      "source": "content/en/libraries/csv/docs/quoting-and-delimiters/index.md",
+      "source_sha256": "847e20bb8cdaf2b8276e1a7f34b341ed0cb846a551cd2b5cc314ef9be96ec10c",
+      "heading_anchors": [
+        "quoting-and-delimiters"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/row-views/",
+      "future_fr_route": "/fr/libraries/csv/docs/row-views/",
+      "source": "content/en/libraries/csv/docs/row-views/index.md",
+      "source_sha256": "89f56106b59099d95288506ffee86d4ed1d88e8b1e993b34f1580a9bd9dc8363",
+      "heading_anchors": [
+        "row-views"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/streaming/",
+      "future_fr_route": "/fr/libraries/csv/docs/streaming/",
+      "source": "content/en/libraries/csv/docs/streaming/index.md",
+      "source_sha256": "7b00b6213eb353fd2a70d400cff62073a72d8eb67d6b394c375539f599ffb77d",
+      "heading_anchors": [
+        "incremental-parsing"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/transformations/",
+      "future_fr_route": "/fr/libraries/csv/docs/transformations/",
+      "source": "content/en/libraries/csv/docs/transformations/index.md",
+      "source_sha256": "c959ab432b00a2f86fc7ee6eb2368f7df6e488def1d15ac10b835141915ea596",
+      "heading_anchors": [
+        "table-transformations"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/docs/writing/",
+      "future_fr_route": "/fr/libraries/csv/docs/writing/",
+      "source": "content/en/libraries/csv/docs/writing/index.md",
+      "source_sha256": "8d64b056271e0b8579aea1e0ca07ae9b46c0189b36a74a2f976c7fca8306ecc7",
+      "heading_anchors": [
+        "writing"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/",
+      "future_fr_route": "/fr/libraries/csv/reference/",
+      "source": "content/en/csv-reference.md",
+      "source_sha256": "7c8c10fee8b93c9ad2418ee7d955100d2ded3705c05cec23a2a9f0f8b845f2b4",
+      "heading_anchors": [
+        "api-reference",
+        "types",
+        "functions",
+        "constants"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/constants/rixcpp-csv-version-major/",
+      "future_fr_route": "/fr/libraries/csv/reference/constants/rixcpp-csv-version-major/",
+      "source": "content/en/libraries/csv/reference/constants/rixcpp-csv-version-major/index.md",
+      "source_sha256": "5b4f269dc64a1c1c7e56c83617103567b37e73e11d5976a49c805293ada9b7eb",
+      "heading_anchors": [
+        "api-rixcpp-csv-version-major",
+        "example",
+        "declarations",
+        "rixcpp-csv-version-major"
+      ],
+      "api_identity_keys": [
+        "RIXCPP_CSV_VERSION_MAJOR macro @include/rix/csv.hpp:40"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/constants/rixcpp-csv-version-minor/",
+      "future_fr_route": "/fr/libraries/csv/reference/constants/rixcpp-csv-version-minor/",
+      "source": "content/en/libraries/csv/reference/constants/rixcpp-csv-version-minor/index.md",
+      "source_sha256": "8987e44761135fbe34999d3074190cc520fef6025dc91a421220d5e140dfea75",
+      "heading_anchors": [
+        "api-rixcpp-csv-version-minor",
+        "example",
+        "declarations",
+        "rixcpp-csv-version-minor"
+      ],
+      "api_identity_keys": [
+        "RIXCPP_CSV_VERSION_MINOR macro @include/rix/csv.hpp:43"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/constants/rixcpp-csv-version-patch/",
+      "future_fr_route": "/fr/libraries/csv/reference/constants/rixcpp-csv-version-patch/",
+      "source": "content/en/libraries/csv/reference/constants/rixcpp-csv-version-patch/index.md",
+      "source_sha256": "65390490ed32b4b443a31c15226d414ef51f42026fe6010d7a1bacf403f457d9",
+      "heading_anchors": [
+        "api-rixcpp-csv-version-patch",
+        "example",
+        "declarations",
+        "rixcpp-csv-version-patch"
+      ],
+      "api_identity_keys": [
+        "RIXCPP_CSV_VERSION_PATCH macro @include/rix/csv.hpp:46"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/constants/rixcpp-csv-version/",
+      "future_fr_route": "/fr/libraries/csv/reference/constants/rixcpp-csv-version/",
+      "source": "content/en/libraries/csv/reference/constants/rixcpp-csv-version/index.md",
+      "source_sha256": "1778d86dd4ed5bd2160b5e5d7c7a38c3faceb8c19a194067e2720a64438d5a73",
+      "heading_anchors": [
+        "api-rixcpp-csv-version",
+        "example",
+        "declarations",
+        "rixcpp-csv-version"
+      ],
+      "api_identity_keys": [
+        "RIXCPP_CSV_VERSION macro @include/rix/csv.hpp:49"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/column-index/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/column-index/",
+      "source": "content/en/libraries/csv/reference/functions/column-index/index.md",
+      "source_sha256": "2ac676176385f967a415e626c631863526075ec0761b031656db20451380d37f",
+      "heading_anchors": [
+        "api-rix-csv-column-index",
+        "example",
+        "declarations",
+        "column-index"
+      ],
+      "api_identity_keys": [
+        "rix::csv::column_index function @include/rix/csv.hpp:1477"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/column/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/column/",
+      "source": "content/en/libraries/csv/reference/functions/column/index.md",
+      "source_sha256": "ee4dcaf7021b85738adddaa79f1845faedaf86381ed11a0f4201b8364036b4e6",
+      "heading_anchors": [
+        "api-rix-csv-column",
+        "example",
+        "declarations",
+        "column"
+      ],
+      "api_identity_keys": [
+        "rix::csv::column function @include/rix/csv.hpp:1502"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/describe/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/describe/",
+      "source": "content/en/libraries/csv/reference/functions/describe/index.md",
+      "source_sha256": "f93dcee0146599df0a38359c48c8f55034e9359e3988faff3101c3480f5b09f6",
+      "heading_anchors": [
+        "api-rix-csv-describe",
+        "example",
+        "declarations",
+        "describe"
+      ],
+      "api_identity_keys": [
+        "rix::csv::describe function @include/rix/csv.hpp:1851"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/filter-rows/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/filter-rows/",
+      "source": "content/en/libraries/csv/reference/functions/filter-rows/index.md",
+      "source_sha256": "9d21f3f8cea44641816aa95ad39907d25ca2fe22f106581491914ba043a01cac",
+      "heading_anchors": [
+        "api-rix-csv-filter-rows",
+        "example",
+        "declarations",
+        "filter-rows"
+      ],
+      "api_identity_keys": [
+        "rix::csv::filter_rows function_template @include/rix/csv.hpp:1582"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/load-csv/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/load-csv/",
+      "source": "content/en/libraries/csv/reference/functions/load-csv/index.md",
+      "source_sha256": "7b521f974711e193145d638dc87182adcd79a1d42ac655b2ec1ff97ff230aebe",
+      "heading_anchors": [
+        "api-rix-csv-load-csv",
+        "declarations",
+        "load-csv"
+      ],
+      "api_identity_keys": [
+        "rix::csv::load_csv function @include/rix/csv.hpp:1897"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/load/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/load/",
+      "source": "content/en/libraries/csv/reference/functions/load/index.md",
+      "source_sha256": "35afb020c1d360695cb843d2453b2f59321392383c4f6a0b76b4abedffc5d55d",
+      "heading_anchors": [
+        "api-rix-csv-load",
+        "example",
+        "declarations",
+        "load",
+        "load-2"
+      ],
+      "api_identity_keys": [
+        "rix::csv::load function @include/rix/csv.hpp:899",
+        "rix::csv::load function @include/rix/csv.hpp:915"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/parse/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/parse/",
+      "source": "content/en/libraries/csv/reference/functions/parse/index.md",
+      "source_sha256": "84b8f497d02cfe799ecdf5e1052124030b350e8ed686ab45efc37472f13fa264",
+      "heading_anchors": [
+        "api-rix-csv-parse",
+        "example",
+        "declarations",
+        "parse",
+        "parse-2"
+      ],
+      "api_identity_keys": [
+        "rix::csv::parse function @include/rix/csv.hpp:756",
+        "rix::csv::parse function @include/rix/csv.hpp:785"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/rows/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/rows/",
+      "source": "content/en/libraries/csv/reference/functions/rows/index.md",
+      "source_sha256": "921ca2f40c87515b8284af1caed0220d1eada45b7c0c268f8bbc03b009fdbfac",
+      "heading_anchors": [
+        "api-rix-csv-rows",
+        "example",
+        "declarations",
+        "rows"
+      ],
+      "api_identity_keys": [
+        "rix::csv::rows function @include/rix/csv.hpp:1462"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/save-csv/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/save-csv/",
+      "source": "content/en/libraries/csv/reference/functions/save-csv/index.md",
+      "source_sha256": "64cb79148f009f653b3c55d8c6d0e8eba002633d8ce7a385103f9b3315c036bb",
+      "heading_anchors": [
+        "api-rix-csv-save-csv",
+        "declarations",
+        "save-csv"
+      ],
+      "api_identity_keys": [
+        "rix::csv::save_csv function @include/rix/csv.hpp:1906"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/save/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/save/",
+      "source": "content/en/libraries/csv/reference/functions/save/index.md",
+      "source_sha256": "77defff8b6be12dd03aea1e80945194accc1e0dc6d5cd352890d3768e523a07d",
+      "heading_anchors": [
+        "api-rix-csv-save",
+        "example",
+        "declarations",
+        "save",
+        "save-2"
+      ],
+      "api_identity_keys": [
+        "rix::csv::save function @include/rix/csv.hpp:936",
+        "rix::csv::save function @include/rix/csv.hpp:957"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/select-columns/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/select-columns/",
+      "source": "content/en/libraries/csv/reference/functions/select-columns/index.md",
+      "source_sha256": "1dce92bc0dbea33ad1fc1a00e380c939a8680433807bc83d876cdc680b631d60",
+      "heading_anchors": [
+        "api-rix-csv-select-columns",
+        "example",
+        "declarations",
+        "select-columns"
+      ],
+      "api_identity_keys": [
+        "rix::csv::select_columns function @include/rix/csv.hpp:1536"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/sniff/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/sniff/",
+      "source": "content/en/libraries/csv/reference/functions/sniff/index.md",
+      "source_sha256": "fec9635278ac35eee34c540139857a4a66f59741f3a83f713f416f8338f67775",
+      "heading_anchors": [
+        "api-rix-csv-sniff",
+        "example",
+        "declarations",
+        "sniff"
+      ],
+      "api_identity_keys": [
+        "rix::csv::sniff function @include/rix/csv.hpp:1723"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/tables-equal/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/tables-equal/",
+      "source": "content/en/libraries/csv/reference/functions/tables-equal/index.md",
+      "source_sha256": "9c4ef6b8a9978c9d17d07aac5a6c9fe72fd1c55511f1bb606cfc6e74a158827e",
+      "heading_anchors": [
+        "api-rix-csv-tables-equal",
+        "example",
+        "declarations",
+        "tables-equal"
+      ],
+      "api_identity_keys": [
+        "rix::csv::tables_equal function @include/rix/csv.hpp:1684"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/transform-fields/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/transform-fields/",
+      "source": "content/en/libraries/csv/reference/functions/transform-fields/index.md",
+      "source_sha256": "e226949dad90a8b34e0a0f5a6489e14a78bf26d3ae0a016f94f957df3a7b6358",
+      "heading_anchors": [
+        "api-rix-csv-transform-fields",
+        "example",
+        "declarations",
+        "transform-fields"
+      ],
+      "api_identity_keys": [
+        "rix::csv::transform_fields function_template @include/rix/csv.hpp:1613"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/transpose/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/transpose/",
+      "source": "content/en/libraries/csv/reference/functions/transpose/index.md",
+      "source_sha256": "a0450cd2048c1dcd44b20a564943a6d79ffc170f6e5f8cf92200288a9198b064",
+      "heading_anchors": [
+        "api-rix-csv-transpose",
+        "example",
+        "declarations",
+        "transpose"
+      ],
+      "api_identity_keys": [
+        "rix::csv::transpose function @include/rix/csv.hpp:1631"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/version/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/version/",
+      "source": "content/en/libraries/csv/reference/functions/version/index.md",
+      "source_sha256": "9b0d13e34338222aeb148adddb1027e690d3789dd22d6eb6331624fc3ee7c329",
+      "heading_anchors": [
+        "api-rix-csv-version",
+        "example",
+        "declarations",
+        "version"
+      ],
+      "api_identity_keys": [
+        "rix::csv::version function @include/rix/csv.hpp:1889"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/vstack-skip-header/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/vstack-skip-header/",
+      "source": "content/en/libraries/csv/reference/functions/vstack-skip-header/index.md",
+      "source_sha256": "650585647e570f467fe148aa41de4e6613e172bdb4059b4c235f5a760e1bacbc",
+      "heading_anchors": [
+        "api-rix-csv-vstack-skip-header",
+        "example",
+        "declarations",
+        "vstack-skip-header"
+      ],
+      "api_identity_keys": [
+        "rix::csv::vstack_skip_header function @include/rix/csv.hpp:1669"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/vstack/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/vstack/",
+      "source": "content/en/libraries/csv/reference/functions/vstack/index.md",
+      "source_sha256": "097ff6088cd1898444caf2731a802929ec4372c3de0b43974480c0ee56871a2b",
+      "heading_anchors": [
+        "api-rix-csv-vstack",
+        "example",
+        "declarations",
+        "vstack"
+      ],
+      "api_identity_keys": [
+        "rix::csv::vstack function @include/rix/csv.hpp:1655"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/write-row/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/write-row/",
+      "source": "content/en/libraries/csv/reference/functions/write-row/index.md",
+      "source_sha256": "55550f295fb7a5bde6967b4ba4546ac50f1771f2fb4f203b4a775b2f3bbf96ee",
+      "heading_anchors": [
+        "api-rix-csv-write-row",
+        "example",
+        "declarations",
+        "write-row"
+      ],
+      "api_identity_keys": [
+        "rix::csv::write_row function @include/rix/csv.hpp:810"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/write-to/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/write-to/",
+      "source": "content/en/libraries/csv/reference/functions/write-to/index.md",
+      "source_sha256": "f5744371eca43686fad127c4a6a49a7c3bac9dc7a2bc7c6f31eb524e8e5bdeea",
+      "heading_anchors": [
+        "api-rix-csv-write-to",
+        "example",
+        "declarations",
+        "write-to"
+      ],
+      "api_identity_keys": [
+        "rix::csv::write_to function @include/rix/csv.hpp:867"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/functions/write/",
+      "future_fr_route": "/fr/libraries/csv/reference/functions/write/",
+      "source": "content/en/libraries/csv/reference/functions/write/index.md",
+      "source_sha256": "eccbf60ef13051669a530add5d5ee1f118d50e8a8ad566eb7b003a55a7f272e0",
+      "heading_anchors": [
+        "api-rix-csv-write",
+        "example",
+        "declarations",
+        "write"
+      ],
+      "api_identity_keys": [
+        "rix::csv::write function @include/rix/csv.hpp:834"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/namespaces/",
+      "future_fr_route": "/fr/libraries/csv/reference/namespaces/",
+      "source": "content/en/libraries/csv/reference/namespaces/index.md",
+      "source_sha256": "843e5923cec0e315ef334f213481762bbe30362fd3184b692ae34e13642873bb",
+      "heading_anchors": [
+        "namespaces",
+        "rix",
+        "csv"
+      ],
+      "api_identity_keys": [
+        "rix namespace @include/rix/csv.hpp:52",
+        "rix::csv namespace @include/rix/csv.hpp:52"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/csv/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/csv/",
+      "source": "content/en/libraries/csv/reference/types/csv/index.md",
+      "source_sha256": "9e66be54330d7c8aa27f8e873ed3be4f8b9b42ad25609dd90da5f4d92c4c0f10",
+      "heading_anchors": [
+        "api-rix-csv-csv",
+        "csv",
+        "example",
+        "members",
+        "parse",
+        "parse-2",
+        "write",
+        "write-row",
+        "write-to",
+        "load",
+        "save",
+        "version"
+      ],
+      "api_identity_keys": [
+        "rix::csv::Csv class @include/rix/csv.hpp:1926",
+        "rix::csv::Csv::parse method @include/rix/csv.hpp:1932",
+        "rix::csv::Csv::parse method @include/rix/csv.hpp:1941",
+        "rix::csv::Csv::write method @include/rix/csv.hpp:1950",
+        "rix::csv::Csv::write_row method @include/rix/csv.hpp:1959",
+        "rix::csv::Csv::write_to method @include/rix/csv.hpp:1968",
+        "rix::csv::Csv::load method @include/rix/csv.hpp:1978",
+        "rix::csv::Csv::save method @include/rix/csv.hpp:1987",
+        "rix::csv::Csv::version method @include/rix/csv.hpp:1997"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/dialect/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/dialect/",
+      "source": "content/en/libraries/csv/reference/types/dialect/index.md",
+      "source_sha256": "18f40cd0e9722063a0054596cfda5c6d3a43f7d7c2c46d2ea55b10a3e3f21996",
+      "heading_anchors": [
+        "api-rix-csv-dialect",
+        "dialect",
+        "example",
+        "members",
+        "separator",
+        "quote-char",
+        "has-header",
+        "line-ending"
+      ],
+      "api_identity_keys": [
+        "rix::csv::Dialect struct @include/rix/csv.hpp:1693",
+        "rix::csv::Dialect::separator field @include/rix/csv.hpp:1695",
+        "rix::csv::Dialect::quote_char field @include/rix/csv.hpp:1696",
+        "rix::csv::Dialect::has_header field @include/rix/csv.hpp:1697",
+        "rix::csv::Dialect::line_ending field @include/rix/csv.hpp:1698"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/dictreader-iterator/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/dictreader-iterator/",
+      "source": "content/en/libraries/csv/reference/types/dictreader-iterator/index.md",
+      "source_sha256": "cf15e8490d73df6719c5d2e570b56a53ffd0b8014862be4baa2da7c1ba490282",
+      "heading_anchors": [
+        "api-rix-csv-dictreader-iterator",
+        "iterator",
+        "example",
+        "members",
+        "value-type",
+        "difference-type",
+        "iterator-category",
+        "pointer",
+        "reference",
+        "iterator-2",
+        "operator-dereference",
+        "operator-increment",
+        "operator-increment-2",
+        "operator-equal",
+        "operator-not-equal"
+      ],
+      "api_identity_keys": [
+        "rix::csv::DictReader::iterator class @include/rix/csv.hpp:1103",
+        "rix::csv::DictReader::iterator::value_type alias @include/rix/csv.hpp:1106",
+        "rix::csv::DictReader::iterator::difference_type alias @include/rix/csv.hpp:1107",
+        "rix::csv::DictReader::iterator::iterator_category alias @include/rix/csv.hpp:1108",
+        "rix::csv::DictReader::iterator::pointer alias @include/rix/csv.hpp:1109",
+        "rix::csv::DictReader::iterator::reference alias @include/rix/csv.hpp:1110",
+        "rix::csv::DictReader::iterator::iterator constructor @include/rix/csv.hpp:1112",
+        "rix::csv::DictReader::iterator::operator* method @include/rix/csv.hpp:1117",
+        "rix::csv::DictReader::iterator::operator++ method @include/rix/csv.hpp:1118",
+        "rix::csv::DictReader::iterator::operator++ method @include/rix/csv.hpp:1123",
+        "rix::csv::DictReader::iterator::operator== method @include/rix/csv.hpp:1129",
+        "rix::csv::DictReader::iterator::operator!= method @include/rix/csv.hpp:1130"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/dictreader/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/dictreader/",
+      "source": "content/en/libraries/csv/reference/types/dictreader/index.md",
+      "source_sha256": "23e56b288f8d13f8f0f972175cbbbbf93501b0ac9ac6a8eb4ded24789b2908fb",
+      "heading_anchors": [
+        "api-rix-csv-dictreader",
+        "dictreader",
+        "example",
+        "members",
+        "dictreader-2",
+        "dictreader-3",
+        "fieldnames",
+        "size",
+        "empty",
+        "begin",
+        "end"
+      ],
+      "api_identity_keys": [
+        "rix::csv::DictReader class @include/rix/csv.hpp:1100",
+        "rix::csv::DictReader::DictReader constructor @include/rix/csv.hpp:1139",
+        "rix::csv::DictReader::DictReader constructor @include/rix/csv.hpp:1145",
+        "rix::csv::DictReader::fieldnames method @include/rix/csv.hpp:1151",
+        "rix::csv::DictReader::size method @include/rix/csv.hpp:1158",
+        "rix::csv::DictReader::empty method @include/rix/csv.hpp:1163",
+        "rix::csv::DictReader::begin method @include/rix/csv.hpp:1165",
+        "rix::csv::DictReader::end method @include/rix/csv.hpp:1172"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/dictwriter/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/dictwriter/",
+      "source": "content/en/libraries/csv/reference/types/dictwriter/index.md",
+      "source_sha256": "89ce7e6dd137cb2295c19e52f59fb7938b6d40104b75072be3c5a700d38690b6",
+      "heading_anchors": [
+        "api-rix-csv-dictwriter",
+        "dictwriter",
+        "example",
+        "members",
+        "dict",
+        "dictwriter-2",
+        "writerow",
+        "writerows",
+        "str",
+        "release",
+        "flush-to",
+        "bytes-written"
+      ],
+      "api_identity_keys": [
+        "rix::csv::DictWriter class @include/rix/csv.hpp:1201",
+        "rix::csv::DictWriter::Dict alias @include/rix/csv.hpp:1205",
+        "rix::csv::DictWriter::DictWriter constructor @include/rix/csv.hpp:1213",
+        "rix::csv::DictWriter::writerow method @include/rix/csv.hpp:1232",
+        "rix::csv::DictWriter::writerows method @include/rix/csv.hpp:1248",
+        "rix::csv::DictWriter::str method @include/rix/csv.hpp:1255",
+        "rix::csv::DictWriter::release method @include/rix/csv.hpp:1259",
+        "rix::csv::DictWriter::flush_to method @include/rix/csv.hpp:1267",
+        "rix::csv::DictWriter::bytes_written method @include/rix/csv.hpp:1274"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/fieldtransformer/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/fieldtransformer/",
+      "source": "content/en/libraries/csv/reference/types/fieldtransformer/index.md",
+      "source_sha256": "8339e3a058e57d39ce7723c25699a61ca40759d1a4724156eb4fcc84c8acaa5d",
+      "heading_anchors": [
+        "api-rix-csv-fieldtransformer",
+        "fieldtransformer",
+        "example"
+      ],
+      "api_identity_keys": [
+        "rix::csv::FieldTransformer concept @include/rix/csv.hpp:82"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/inputstreamlike/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/inputstreamlike/",
+      "source": "content/en/libraries/csv/reference/types/inputstreamlike/index.md",
+      "source_sha256": "4882793484c6f30b9c349d1343b30f5e24fae85ed50721f873894b82f086fe36",
+      "heading_anchors": [
+        "api-rix-csv-inputstreamlike",
+        "inputstreamlike",
+        "example"
+      ],
+      "api_identity_keys": [
+        "rix::csv::InputStreamLike concept @include/rix/csv.hpp:71"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/options/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/options/",
+      "source": "content/en/libraries/csv/reference/types/options/index.md",
+      "source_sha256": "a9bb1650019b2ec808817727130d766c748268a61fd7f47aca8146cb312e28fb",
+      "heading_anchors": [
+        "api-rix-csv-options",
+        "options",
+        "example",
+        "members",
+        "separator",
+        "quote-char",
+        "trim-whitespace",
+        "skip-empty-lines",
+        "skip-comments",
+        "comment-char",
+        "max-field-size",
+        "max-fields-per-row",
+        "field-transformer",
+        "row-filter"
+      ],
+      "api_identity_keys": [
+        "rix::csv::Options struct @include/rix/csv.hpp:146",
+        "rix::csv::Options::separator field @include/rix/csv.hpp:149",
+        "rix::csv::Options::quote_char field @include/rix/csv.hpp:152",
+        "rix::csv::Options::trim_whitespace field @include/rix/csv.hpp:156",
+        "rix::csv::Options::skip_empty_lines field @include/rix/csv.hpp:160",
+        "rix::csv::Options::skip_comments field @include/rix/csv.hpp:163",
+        "rix::csv::Options::comment_char field @include/rix/csv.hpp:166",
+        "rix::csv::Options::max_field_size field @include/rix/csv.hpp:169",
+        "rix::csv::Options::max_fields_per_row field @include/rix/csv.hpp:172",
+        "rix::csv::Options::field_transformer field @include/rix/csv.hpp:186",
+        "rix::csv::Options::row_filter field @include/rix/csv.hpp:198"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/parseerror/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/parseerror/",
+      "source": "content/en/libraries/csv/reference/types/parseerror/index.md",
+      "source_sha256": "c5a82a78926bdfe45fd72887355e0daa746a9b0a3bbb786d00fd5a1c8c98c3a1",
+      "heading_anchors": [
+        "api-rix-csv-parseerror",
+        "parseerror",
+        "example",
+        "members",
+        "parseerror-2",
+        "parseerror-3",
+        "message",
+        "line",
+        "col"
+      ],
+      "api_identity_keys": [
+        "rix::csv::ParseError class @include/rix/csv.hpp:56",
+        "rix::csv::ParseError class @include/rix/csv.hpp:90",
+        "rix::csv::ParseError::ParseError constructor @include/rix/csv.hpp:98",
+        "rix::csv::ParseError::message method @include/rix/csv.hpp:106",
+        "rix::csv::ParseError::line method @include/rix/csv.hpp:108",
+        "rix::csv::ParseError::col method @include/rix/csv.hpp:110"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/row/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/row/",
+      "source": "content/en/libraries/csv/reference/types/row/index.md",
+      "source_sha256": "302989acee6ecc9169856487bd8c85303522ff476001ea00a8595d7ace0716b1",
+      "heading_anchors": [
+        "api-rix-csv-row",
+        "row",
+        "example"
+      ],
+      "api_identity_keys": [
+        "rix::csv::Row alias @include/rix/csv.hpp:64"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/rowpredicate/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/rowpredicate/",
+      "source": "content/en/libraries/csv/reference/types/rowpredicate/index.md",
+      "source_sha256": "24640b7caf517bba8565e16a79e381e92391b0281fa4709a9992f8faa8de366a",
+      "heading_anchors": [
+        "api-rix-csv-rowpredicate",
+        "rowpredicate",
+        "example"
+      ],
+      "api_identity_keys": [
+        "rix::csv::RowPredicate concept @include/rix/csv.hpp:76"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/rowview-iterator/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/rowview-iterator/",
+      "source": "content/en/libraries/csv/reference/types/rowview-iterator/index.md",
+      "source_sha256": "00949cbe61b9315977d6d445f18ccfb8f992742a84abe521b8be5690dae6857f",
+      "heading_anchors": [
+        "api-rix-csv-rowview-iterator",
+        "iterator",
+        "example",
+        "members",
+        "value-type",
+        "difference-type",
+        "iterator-category",
+        "pointer",
+        "reference",
+        "iterator-2",
+        "operator-dereference",
+        "operator-increment",
+        "operator-increment-2",
+        "operator-equal",
+        "operator-not-equal"
+      ],
+      "api_identity_keys": [
+        "rix::csv::RowView::iterator class @include/rix/csv.hpp:980",
+        "rix::csv::RowView::iterator::value_type alias @include/rix/csv.hpp:983",
+        "rix::csv::RowView::iterator::difference_type alias @include/rix/csv.hpp:984",
+        "rix::csv::RowView::iterator::iterator_category alias @include/rix/csv.hpp:985",
+        "rix::csv::RowView::iterator::pointer alias @include/rix/csv.hpp:986",
+        "rix::csv::RowView::iterator::reference alias @include/rix/csv.hpp:987",
+        "rix::csv::RowView::iterator::iterator constructor @include/rix/csv.hpp:989",
+        "rix::csv::RowView::iterator::operator* method @include/rix/csv.hpp:992",
+        "rix::csv::RowView::iterator::operator++ method @include/rix/csv.hpp:993",
+        "rix::csv::RowView::iterator::operator++ method @include/rix/csv.hpp:998",
+        "rix::csv::RowView::iterator::operator== method @include/rix/csv.hpp:1004",
+        "rix::csv::RowView::iterator::operator!= method @include/rix/csv.hpp:1005"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/rowview/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/rowview/",
+      "source": "content/en/libraries/csv/reference/types/rowview/index.md",
+      "source_sha256": "5b6ae84eea0e1867f72a467f8098f23df19b11c48e108f3256156ad42580487e",
+      "heading_anchors": [
+        "api-rix-csv-rowview",
+        "rowview",
+        "example",
+        "members",
+        "rowview-2",
+        "size",
+        "empty",
+        "at",
+        "operator-index",
+        "contains",
+        "header",
+        "data",
+        "begin",
+        "end"
+      ],
+      "api_identity_keys": [
+        "rix::csv::RowView class @include/rix/csv.hpp:977",
+        "rix::csv::RowView::RowView constructor @include/rix/csv.hpp:1017",
+        "rix::csv::RowView::size method @include/rix/csv.hpp:1023",
+        "rix::csv::RowView::empty method @include/rix/csv.hpp:1028",
+        "rix::csv::RowView::at method @include/rix/csv.hpp:1032",
+        "rix::csv::RowView::operator[] method @include/rix/csv.hpp:1041",
+        "rix::csv::RowView::contains method @include/rix/csv.hpp:1059",
+        "rix::csv::RowView::header method @include/rix/csv.hpp:1067",
+        "rix::csv::RowView::data method @include/rix/csv.hpp:1070",
+        "rix::csv::RowView::begin method @include/rix/csv.hpp:1072",
+        "rix::csv::RowView::end method @include/rix/csv.hpp:1073"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/streamingparser/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/streamingparser/",
+      "source": "content/en/libraries/csv/reference/types/streamingparser/index.md",
+      "source_sha256": "c4117a87713d578dd80fefc92b6eeb4b4429d1069420abec1398a7babe6b9458",
+      "heading_anchors": [
+        "api-rix-csv-streamingparser",
+        "streamingparser",
+        "example",
+        "members",
+        "callback",
+        "streamingparser-2",
+        "push",
+        "push-2",
+        "finish",
+        "parse",
+        "parse-2",
+        "reset"
+      ],
+      "api_identity_keys": [
+        "rix::csv::StreamingParser class @include/rix/csv.hpp:1301",
+        "rix::csv::StreamingParser::Callback alias @include/rix/csv.hpp:1305",
+        "rix::csv::StreamingParser::StreamingParser constructor @include/rix/csv.hpp:1313",
+        "rix::csv::StreamingParser::push method @include/rix/csv.hpp:1321",
+        "rix::csv::StreamingParser::push method @include/rix/csv.hpp:1324",
+        "rix::csv::StreamingParser::finish method @include/rix/csv.hpp:1331",
+        "rix::csv::StreamingParser::parse method @include/rix/csv.hpp:1334",
+        "rix::csv::StreamingParser::parse method @include/rix/csv.hpp:1341",
+        "rix::csv::StreamingParser::reset method @include/rix/csv.hpp:1348"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/table/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/table/",
+      "source": "content/en/libraries/csv/reference/types/table/index.md",
+      "source_sha256": "fd660bc36dc9b2b861b1e2e77d0b69beb66348bf282c63194f370b1c7f199558",
+      "heading_anchors": [
+        "api-rix-csv-table",
+        "table",
+        "example"
+      ],
+      "api_identity_keys": [
+        "rix::csv::Table alias @include/rix/csv.hpp:67"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "csv",
+      "en_route": "/libraries/csv/reference/types/writeoptions/",
+      "future_fr_route": "/fr/libraries/csv/reference/types/writeoptions/",
+      "source": "content/en/libraries/csv/reference/types/writeoptions/index.md",
+      "source_sha256": "0bf5f5114616f4615547ef34722bc96b9b4cfcdffc632b37745a31109cb84e88",
+      "heading_anchors": [
+        "api-rix-csv-writeoptions",
+        "writeoptions",
+        "example",
+        "members",
+        "separator",
+        "quote-char",
+        "line-ending",
+        "always-quote",
+        "trim-before-write"
+      ],
+      "api_identity_keys": [
+        "rix::csv::WriteOptions struct @include/rix/csv.hpp:211",
+        "rix::csv::WriteOptions::separator field @include/rix/csv.hpp:214",
+        "rix::csv::WriteOptions::quote_char field @include/rix/csv.hpp:217",
+        "rix::csv::WriteOptions::line_ending field @include/rix/csv.hpp:221",
+        "rix::csv::WriteOptions::always_quote field @include/rix/csv.hpp:224",
+        "rix::csv::WriteOptions::trim_before_write field @include/rix/csv.hpp:228"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/",
+      "future_fr_route": "/fr/libraries/pdf/docs/",
+      "source": "content/en/pdf-docs.md",
+      "source_sha256": "6a8fa5a11f2653582a6df31f276c7f730ae81a45c65ff5613cde9c975e4e3adf",
+      "heading_anchors": [
+        "pdf-documentation",
+        "guides"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/coordinates-and-units/",
+      "future_fr_route": "/fr/libraries/pdf/docs/coordinates-and-units/",
+      "source": "content/en/libraries/pdf/docs/coordinates-and-units/index.md",
+      "source_sha256": "be763cbf16e181d4a61ae1102466c9cc1a8e8701d8c4f778e8f8f0a8e500e9c7",
+      "heading_anchors": [
+        "coordinates-and-units"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/documents/",
+      "future_fr_route": "/fr/libraries/pdf/docs/documents/",
+      "source": "content/en/libraries/pdf/docs/documents/index.md",
+      "source_sha256": "b67f0e3aa26b10a718c6289b1d05038dc6427831e57c23b10221d97006328c8d",
+      "heading_anchors": [
+        "documents-and-metadata"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/drawing/",
+      "future_fr_route": "/fr/libraries/pdf/docs/drawing/",
+      "source": "content/en/libraries/pdf/docs/drawing/index.md",
+      "source_sha256": "08d049293db8772f9248abaa8566192b0b53402d73a81a32c66f3ea8d8c163e9",
+      "heading_anchors": [
+        "drawing-and-colors"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/error-handling/",
+      "future_fr_route": "/fr/libraries/pdf/docs/error-handling/",
+      "source": "content/en/libraries/pdf/docs/error-handling/index.md",
+      "source_sha256": "2d9f0c9b1b1350a6f54b5c4e8eef87c64cc6d0041b9e42d7ecea8e04eb22a00c",
+      "heading_anchors": [
+        "errors-and-results"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/getting-started/",
+      "future_fr_route": "/fr/libraries/pdf/docs/getting-started/",
+      "source": "content/en/libraries/pdf/docs/getting-started/index.md",
+      "source_sha256": "ac5aed924c5ed89f94e5171c8e043b1e03365416c460601951b43f6ea466047a",
+      "heading_anchors": [
+        "first-pdf-document"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/guarantees-and-limitations/",
+      "future_fr_route": "/fr/libraries/pdf/docs/guarantees-and-limitations/",
+      "source": "content/en/libraries/pdf/docs/guarantees-and-limitations/index.md",
+      "source_sha256": "0f8cd06169b5a4b4b2f97ccf6f27120848f85011bd0744245c59774a80c9246c",
+      "heading_anchors": [
+        "pdf-compatibility-and-limitations"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/images/",
+      "future_fr_route": "/fr/libraries/pdf/docs/images/",
+      "source": "content/en/libraries/pdf/docs/images/index.md",
+      "source_sha256": "68eb0afa178c04b31a0e91b978dcc7f0d9f4484ca5e8e08ce366705fd1e1c207",
+      "heading_anchors": [
+        "jpeg-images"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/installation/",
+      "future_fr_route": "/fr/libraries/pdf/docs/installation/",
+      "source": "content/en/libraries/pdf/docs/installation/index.md",
+      "source_sha256": "ccc4f0fe033ddfc2c7f077b26fad508490bda386cfe356310882eb5a6ebf1b90",
+      "heading_anchors": [
+        "install-pdf"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/memory/",
+      "future_fr_route": "/fr/libraries/pdf/docs/memory/",
+      "source": "content/en/libraries/pdf/docs/memory/index.md",
+      "source_sha256": "586936b019203d3c3298b9ac2f7d1490d57e0288a4ad552d6c4936a1198c55b9",
+      "heading_anchors": [
+        "memory-behavior"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/metadata/",
+      "future_fr_route": "/fr/libraries/pdf/docs/metadata/",
+      "source": "content/en/libraries/pdf/docs/metadata/index.md",
+      "source_sha256": "332e2117c82ddc30f92ac978de9a1c02803a84d0bab8bccb7675173b7806d451",
+      "heading_anchors": [
+        "document-metadata"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/pages/",
+      "future_fr_route": "/fr/libraries/pdf/docs/pages/",
+      "source": "content/en/libraries/pdf/docs/pages/index.md",
+      "source_sha256": "886a463e7224167b2b23172ed7d552494af98c5d46a843d6433f7e5efef58eb9",
+      "heading_anchors": [
+        "pages-and-page-sizes"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/resource-ownership/",
+      "future_fr_route": "/fr/libraries/pdf/docs/resource-ownership/",
+      "source": "content/en/libraries/pdf/docs/resource-ownership/index.md",
+      "source_sha256": "68ee0386f4293613d7aa0abe601c2982132deabfd3ecd9f0fee6e7a59ef80f84",
+      "heading_anchors": [
+        "resource-ownership"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/security/",
+      "future_fr_route": "/fr/libraries/pdf/docs/security/",
+      "source": "content/en/libraries/pdf/docs/security/index.md",
+      "source_sha256": "72d820e389b614d6ba8b0d90510581006270f1adfb728cb7454f27a61964f0b4",
+      "heading_anchors": [
+        "pdf-security"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/serialization/",
+      "future_fr_route": "/fr/libraries/pdf/docs/serialization/",
+      "source": "content/en/libraries/pdf/docs/serialization/index.md",
+      "source_sha256": "12745c32aa1aedd5d39f013549df8c2f91aa2e6300ea741f846e8475740d6a35",
+      "heading_anchors": [
+        "serialization-and-file-output"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/tables/",
+      "future_fr_route": "/fr/libraries/pdf/docs/tables/",
+      "source": "content/en/libraries/pdf/docs/tables/index.md",
+      "source_sha256": "c70ec78b8b4a4a368bf2b0a247da9d90bd7b5f63cd42822358e41954d118b0c5",
+      "heading_anchors": [
+        "tables"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/docs/text-and-fonts/",
+      "future_fr_route": "/fr/libraries/pdf/docs/text-and-fonts/",
+      "source": "content/en/libraries/pdf/docs/text-and-fonts/index.md",
+      "source_sha256": "d2a85b3dee978a4560f47d4bfd909b7064e43f51a04a51cf986e9939955e24ea",
+      "heading_anchors": [
+        "text-and-fonts"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/",
+      "future_fr_route": "/fr/libraries/pdf/reference/",
+      "source": "content/en/pdf-reference.md",
+      "source_sha256": "14a39f98c401d774ee31ae037e4bf0da40c376d4a27694363b38cdd9677fd4fb",
+      "heading_anchors": [
+        "api-reference",
+        "types",
+        "functions",
+        "constants"
+      ],
+      "api_identity_keys": [],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/constants/millimeters-per-inch/",
+      "future_fr_route": "/fr/libraries/pdf/reference/constants/millimeters-per-inch/",
+      "source": "content/en/libraries/pdf/reference/constants/millimeters-per-inch/index.md",
+      "source_sha256": "e219da23ac47a63c15f1cc8cdeb6eb5c9001f43d411de0c3bc13f40d8cfe2200",
+      "heading_anchors": [
+        "api-rix-pdf-millimeters-per-inch",
+        "example",
+        "declarations",
+        "millimeters-per-inch"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::MILLIMETERS_PER_INCH variable @include/rix/pdf/core/Units.hpp:38"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/constants/points-per-inch/",
+      "future_fr_route": "/fr/libraries/pdf/reference/constants/points-per-inch/",
+      "source": "content/en/libraries/pdf/reference/constants/points-per-inch/index.md",
+      "source_sha256": "0eecdf4c50d5f7227e567bd65de85001864d00c3725901e54dd5838c69413fa4",
+      "heading_anchors": [
+        "api-rix-pdf-points-per-inch",
+        "example",
+        "declarations",
+        "points-per-inch"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::POINTS_PER_INCH variable @include/rix/pdf/core/Units.hpp:33"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/base-font-name/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/base-font-name/",
+      "source": "content/en/libraries/pdf/reference/functions/base-font-name/index.md",
+      "source_sha256": "33d6aa1e1ad11502a398825e732a7962839c4adcbe58d6e9a206e479b8268493",
+      "heading_anchors": [
+        "api-rix-pdf-base-font-name",
+        "example",
+        "declarations",
+        "base-font-name"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::base_font_name function @include/rix/pdf/core/Font.hpp:95"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/centimeters/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/centimeters/",
+      "source": "content/en/libraries/pdf/reference/functions/centimeters/index.md",
+      "source_sha256": "9864c50151b369e03c52a8616b6f21677581b1d77b74da6c6faadfd7b26312c8",
+      "heading_anchors": [
+        "api-rix-pdf-centimeters",
+        "example",
+        "declarations",
+        "centimeters"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::centimeters function @include/rix/pdf/core/Units.hpp:68"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/clamp-non-negative/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/clamp-non-negative/",
+      "source": "content/en/libraries/pdf/reference/functions/clamp-non-negative/index.md",
+      "source_sha256": "05aeacb07af4ebcc0b29b905e371af4fb5c7436fd415699b7d14630eb31093f6",
+      "heading_anchors": [
+        "api-rix-pdf-clamp-non-negative",
+        "example",
+        "declarations",
+        "clamp-non-negative"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::clamp_non_negative function @include/rix/pdf/core/Units.hpp:134"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/family-name/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/family-name/",
+      "source": "content/en/libraries/pdf/reference/functions/family-name/index.md",
+      "source_sha256": "61bd89ba6a73ab859c63ad556fbece0933660860f1d25227294e42afb05469aa",
+      "heading_anchors": [
+        "api-rix-pdf-family-name",
+        "example",
+        "declarations",
+        "family-name"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::family_name function @include/rix/pdf/core/Font.hpp:103"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/font-family/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/font-family/",
+      "source": "content/en/libraries/pdf/reference/functions/font-family/index.md",
+      "source_sha256": "3c5229b9ba08ee63209acd406064ce503df223b72b2393dfb05a6c1785169cc8",
+      "heading_anchors": [
+        "api-rix-pdf-font-family",
+        "example",
+        "declarations",
+        "font-family"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::font_family function @include/rix/pdf/core/Font.hpp:111"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/font-style/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/font-style/",
+      "source": "content/en/libraries/pdf/reference/functions/font-style/index.md",
+      "source_sha256": "c1f337bfdeff21dde7f0a6892b10c0b04ecb3cad23959b4cb02c276cbdc69b14",
+      "heading_anchors": [
+        "api-rix-pdf-font-style",
+        "example",
+        "declarations",
+        "font-style"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::font_style function @include/rix/pdf/core/Font.hpp:119"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/inches/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/inches/",
+      "source": "content/en/libraries/pdf/reference/functions/inches/index.md",
+      "source_sha256": "95e5933b32afcfd25945d5ea4015483900cccb1514f15047bab3cd972dd88a9e",
+      "heading_anchors": [
+        "api-rix-pdf-inches",
+        "example",
+        "declarations",
+        "inches"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::inches function @include/rix/pdf/core/Units.hpp:46"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-bold/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-bold/",
+      "source": "content/en/libraries/pdf/reference/functions/is-bold/index.md",
+      "source_sha256": "ef96311702f44ad0103d77fc2161c7a2de34efa268b47ef620138a2dc84d18f7",
+      "heading_anchors": [
+        "api-rix-pdf-is-bold",
+        "example",
+        "declarations",
+        "is-bold"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_bold function @include/rix/pdf/core/Font.hpp:127"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-center/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-center/",
+      "source": "content/en/libraries/pdf/reference/functions/is-center/index.md",
+      "source_sha256": "653dc6cbb616d5fa42e0adb9bd03d1e9657aa28319f624d106020427b7a6e5e4",
+      "heading_anchors": [
+        "api-rix-pdf-is-center",
+        "example",
+        "declarations",
+        "is-center"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_center function @include/rix/pdf/core/Align.hpp:76"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-dashed/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-dashed/",
+      "source": "content/en/libraries/pdf/reference/functions/is-dashed/index.md",
+      "source_sha256": "0c65753d83c8b3105f98362ea0f6b18755d2d4b7fd4c88c8d1841ae6a9b86d4f",
+      "heading_anchors": [
+        "api-rix-pdf-is-dashed",
+        "example",
+        "declarations",
+        "is-dashed"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_dashed function @include/rix/pdf/core/LineStyle.hpp:73"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-dotted/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-dotted/",
+      "source": "content/en/libraries/pdf/reference/functions/is-dotted/index.md",
+      "source_sha256": "92b903a686c81e637a4ebf6bb4388521526c74e0b3ed4e09b4aac054b375d0a1",
+      "heading_anchors": [
+        "api-rix-pdf-is-dotted",
+        "example",
+        "declarations",
+        "is-dotted"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_dotted function @include/rix/pdf/core/LineStyle.hpp:84"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-italic/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-italic/",
+      "source": "content/en/libraries/pdf/reference/functions/is-italic/index.md",
+      "source_sha256": "e13becc27300a85c135b2120d18a4ed56c333575d2af15d63740215fc31908f5",
+      "heading_anchors": [
+        "api-rix-pdf-is-italic",
+        "example",
+        "declarations",
+        "is-italic"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_italic function @include/rix/pdf/core/Font.hpp:135"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-justify/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-justify/",
+      "source": "content/en/libraries/pdf/reference/functions/is-justify/index.md",
+      "source_sha256": "09b19a30cb5e42682655952a3713e094a064f6a7c01133c4da57fa828ec9f75b",
+      "heading_anchors": [
+        "api-rix-pdf-is-justify",
+        "example",
+        "declarations",
+        "is-justify"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_justify function @include/rix/pdf/core/Align.hpp:98"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-left/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-left/",
+      "source": "content/en/libraries/pdf/reference/functions/is-left/index.md",
+      "source_sha256": "fc9b6cc2261e6034092c27da1889ed78df51a2f2b63d813cd1f8bf9c74d4ee62",
+      "heading_anchors": [
+        "api-rix-pdf-is-left",
+        "example",
+        "declarations",
+        "is-left"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_left function @include/rix/pdf/core/Align.hpp:65"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-monospaced/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-monospaced/",
+      "source": "content/en/libraries/pdf/reference/functions/is-monospaced/index.md",
+      "source_sha256": "d2da0c12a85ba228a65c0558103fb8a1896fa6f75b5787d05860d86d08f1790b",
+      "heading_anchors": [
+        "api-rix-pdf-is-monospaced",
+        "example",
+        "declarations",
+        "is-monospaced"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_monospaced function @include/rix/pdf/core/Font.hpp:143"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-non-negative/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-non-negative/",
+      "source": "content/en/libraries/pdf/reference/functions/is-non-negative/index.md",
+      "source_sha256": "797bd0709f8a69e886c7094a5f14873d2e18352360d30fc1930038a068d91cd2",
+      "heading_anchors": [
+        "api-rix-pdf-is-non-negative",
+        "example",
+        "declarations",
+        "is-non-negative"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_non_negative function @include/rix/pdf/core/Units.hpp:123"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-positive/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-positive/",
+      "source": "content/en/libraries/pdf/reference/functions/is-positive/index.md",
+      "source_sha256": "f260b804b228e881a67de0d87d2452c6da7a4e7e795938be58bb29ab98aff3d0",
+      "heading_anchors": [
+        "api-rix-pdf-is-positive",
+        "example",
+        "declarations",
+        "is-positive"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_positive function @include/rix/pdf/core/Units.hpp:112"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-right/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-right/",
+      "source": "content/en/libraries/pdf/reference/functions/is-right/index.md",
+      "source_sha256": "46df927e7179f69e164182a803dab7c6d4709b3829a5daddb1797af8df917b22",
+      "heading_anchors": [
+        "api-rix-pdf-is-right",
+        "example",
+        "declarations",
+        "is-right"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_right function @include/rix/pdf/core/Align.hpp:87"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-solid/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-solid/",
+      "source": "content/en/libraries/pdf/reference/functions/is-solid/index.md",
+      "source_sha256": "640075aa4c538652d36c4f506c12ad379b56c2411a3fa0bc0f4af2404cfc16d7",
+      "heading_anchors": [
+        "api-rix-pdf-is-solid",
+        "example",
+        "declarations",
+        "is-solid"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_solid function @include/rix/pdf/core/LineStyle.hpp:62"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/is-standard-font/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/is-standard-font/",
+      "source": "content/en/libraries/pdf/reference/functions/is-standard-font/index.md",
+      "source_sha256": "36e8806dfe6ea1d74475111f80b9996a2298f2ea00d8c99b123fc4e186f7dd85",
+      "heading_anchors": [
+        "api-rix-pdf-is-standard-font",
+        "example",
+        "declarations",
+        "is-standard-font"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::is_standard_font function @include/rix/pdf/core/Font.hpp:151"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/make-font/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/make-font/",
+      "source": "content/en/libraries/pdf/reference/functions/make-font/index.md",
+      "source_sha256": "7af6fa609f3628fad5efc31e4b2b1c5ac5197b576e535e9019110cb8482ca50e",
+      "heading_anchors": [
+        "api-rix-pdf-make-font",
+        "example",
+        "declarations",
+        "make-font"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::make_font function @include/rix/pdf/core/Font.hpp:85"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/make-pdf-error/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/make-pdf-error/",
+      "source": "content/en/libraries/pdf/reference/functions/make-pdf-error/index.md",
+      "source_sha256": "63e6b95ec618ccfe651eb426d8963c0719507dd574f2c1a7368827694046c11f",
+      "heading_anchors": [
+        "api-rix-pdf-make-pdf-error",
+        "example",
+        "declarations",
+        "make-pdf-error"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::make_pdf_error function @include/rix/pdf/core/Error.hpp:140"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/make-pdf-ok/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/make-pdf-ok/",
+      "source": "content/en/libraries/pdf/reference/functions/make-pdf-ok/index.md",
+      "source_sha256": "b5f2d6574a679f882a4248dd947ea15d4236f05f684ee2c0ae8c62b967bef0e6",
+      "heading_anchors": [
+        "api-rix-pdf-make-pdf-ok",
+        "example",
+        "declarations",
+        "make-pdf-ok"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::make_pdf_ok function @include/rix/pdf/core/Error.hpp:131"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/millimeters/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/millimeters/",
+      "source": "content/en/libraries/pdf/reference/functions/millimeters/index.md",
+      "source_sha256": "a546f79b868669c71c6447492c71898d56bb0fdb16d0eec5c140480fbdf05ecb",
+      "heading_anchors": [
+        "api-rix-pdf-millimeters",
+        "example",
+        "declarations",
+        "millimeters"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::millimeters function @include/rix/pdf/core/Units.hpp:57"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/module/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/module/",
+      "source": "content/en/libraries/pdf/reference/functions/module/index.md",
+      "source_sha256": "7f1e6854b2ec182bb09e204b21fb506f9142b5c8247917d07505c83e1e4712b6",
+      "heading_anchors": [
+        "api-rix-pdf-module",
+        "example",
+        "declarations",
+        "module"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::module function @include/rix/pdf.hpp:60"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/operator-equal/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/operator-equal/",
+      "source": "content/en/libraries/pdf/reference/functions/operator-equal/index.md",
+      "source_sha256": "08df485cbadaa787be7ed9aaf5e6187815544f230076a29f96135c1cd1ef1b5c",
+      "heading_anchors": [
+        "api-rix-pdf-operator-equal",
+        "example",
+        "declarations",
+        "operator-equal",
+        "operator-equal-2",
+        "operator-equal-3",
+        "operator-equal-4",
+        "operator-equal-5"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::operator== function @include/rix/pdf/core/Color.hpp:245",
+        "rix::pdf::operator== function @include/rix/pdf/core/Margins.hpp:285",
+        "rix::pdf::operator== function @include/rix/pdf/core/PageSize.hpp:265",
+        "rix::pdf::operator== function @include/rix/pdf/document/BorderStyle.hpp:378",
+        "rix::pdf::operator== function @include/rix/pdf/document/TextStyle.hpp:287"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/operator-not-equal/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/operator-not-equal/",
+      "source": "content/en/libraries/pdf/reference/functions/operator-not-equal/index.md",
+      "source_sha256": "4cbfcc658ff976591cb115fa592b5bf1d4a5970bc7a017ac10ebceae929d03d3",
+      "heading_anchors": [
+        "api-rix-pdf-operator-not-equal",
+        "example",
+        "declarations",
+        "operator-not-equal",
+        "operator-not-equal-2",
+        "operator-not-equal-3",
+        "operator-not-equal-4",
+        "operator-not-equal-5"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::operator!= function @include/rix/pdf/core/Color.hpp:259",
+        "rix::pdf::operator!= function @include/rix/pdf/core/Margins.hpp:299",
+        "rix::pdf::operator!= function @include/rix/pdf/core/PageSize.hpp:279",
+        "rix::pdf::operator!= function @include/rix/pdf/document/BorderStyle.hpp:392",
+        "rix::pdf::operator!= function @include/rix/pdf/document/TextStyle.hpp:301"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/pdf-color-space-name/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/pdf-color-space-name/",
+      "source": "content/en/libraries/pdf/reference/functions/pdf-color-space-name/index.md",
+      "source_sha256": "20cd0787f29b26f5840106f096461ecb623c4526a83e724eb01d6e41d6c0134f",
+      "heading_anchors": [
+        "api-rix-pdf-pdf-color-space-name",
+        "example",
+        "declarations",
+        "pdf-color-space-name"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::pdf_color_space_name function @include/rix/pdf/document/Image.hpp:209"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/pdf-make-table-pdf/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/pdf-make-table-pdf/",
+      "source": "content/en/libraries/pdf/reference/functions/pdf-make-table-pdf/index.md",
+      "source_sha256": "da6cef35a91d70d885bb4a4ea421899e1cf2006af949d1f3df43a54434fae829",
+      "heading_anchors": [
+        "api-pdf-make-table-pdf",
+        "declarations",
+        "make-table-pdf"
+      ],
+      "api_identity_keys": [
+        "pdf::make_table_pdf function @include/rix/pdf/pdf.hpp:1178"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/pdf-make-text-pdf/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/pdf-make-text-pdf/",
+      "source": "content/en/libraries/pdf/reference/functions/pdf-make-text-pdf/index.md",
+      "source_sha256": "c55de83cf7b4d8151307b6ecd5af4ddccee9149ce8101a454543385e76400d00",
+      "heading_anchors": [
+        "api-pdf-make-text-pdf",
+        "declarations",
+        "make-text-pdf"
+      ],
+      "api_identity_keys": [
+        "pdf::make_text_pdf function @include/rix/pdf/pdf.hpp:1155"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/points-to-centimeters/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/points-to-centimeters/",
+      "source": "content/en/libraries/pdf/reference/functions/points-to-centimeters/index.md",
+      "source_sha256": "5580029b0492e212919e2482ea902f902133763f0f966364864861a406b8b295",
+      "heading_anchors": [
+        "api-rix-pdf-points-to-centimeters",
+        "example",
+        "declarations",
+        "points-to-centimeters"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::points_to_centimeters function @include/rix/pdf/core/Units.hpp:101"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/points-to-inches/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/points-to-inches/",
+      "source": "content/en/libraries/pdf/reference/functions/points-to-inches/index.md",
+      "source_sha256": "88fba78274e166faa168eb36bc07ec6274e92b994e7908ec32faa1eb363f0f6d",
+      "heading_anchors": [
+        "api-rix-pdf-points-to-inches",
+        "example",
+        "declarations",
+        "points-to-inches"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::points_to_inches function @include/rix/pdf/core/Units.hpp:79"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/points-to-millimeters/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/points-to-millimeters/",
+      "source": "content/en/libraries/pdf/reference/functions/points-to-millimeters/index.md",
+      "source_sha256": "c4f942a2b2ff786b7abebcebef20fef6814d1ea13f8680871b90f91afedeaf79",
+      "heading_anchors": [
+        "api-rix-pdf-points-to-millimeters",
+        "example",
+        "declarations",
+        "points-to-millimeters"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::points_to_millimeters function @include/rix/pdf/core/Units.hpp:90"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/to-string/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/to-string/",
+      "source": "content/en/libraries/pdf/reference/functions/to-string/index.md",
+      "source_sha256": "cf765e06dd6420e3bb6b89b2c2f3989b7d4348fb4863db692373997a726b62b0",
+      "heading_anchors": [
+        "api-rix-pdf-to-string",
+        "example",
+        "declarations",
+        "to-string",
+        "to-string-2",
+        "to-string-3",
+        "to-string-4"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::to_string function @include/rix/pdf/core/Align.hpp:42",
+        "rix::pdf::to_string function @include/rix/pdf/core/Error.hpp:124",
+        "rix::pdf::to_string function @include/rix/pdf/core/LineStyle.hpp:41",
+        "rix::pdf::to_string function @include/rix/pdf/document/Image.hpp:201"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/version-major/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/version-major/",
+      "source": "content/en/libraries/pdf/reference/functions/version-major/index.md",
+      "source_sha256": "7ac12fff9a998cc19dbe526b684ee66b3daaee188f29e93d27860fabb36e9fc2",
+      "heading_anchors": [
+        "api-rix-pdf-version-major",
+        "example",
+        "declarations",
+        "version-major"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::version_major function @include/rix/pdf/Version.hpp:36"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/version-minor/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/version-minor/",
+      "source": "content/en/libraries/pdf/reference/functions/version-minor/index.md",
+      "source_sha256": "dd471ff819687fb9118428eee574075ee3280f7911853ed8764738322a0dabbe",
+      "heading_anchors": [
+        "api-rix-pdf-version-minor",
+        "example",
+        "declarations",
+        "version-minor"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::version_minor function @include/rix/pdf/Version.hpp:43"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/version-number/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/version-number/",
+      "source": "content/en/libraries/pdf/reference/functions/version-number/index.md",
+      "source_sha256": "d9becfe71337ccdd3f8d8b1bde6f063b1255d285091feeb27c2abb5c539a2728",
+      "heading_anchors": [
+        "api-rix-pdf-version-number",
+        "example",
+        "declarations",
+        "version-number"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::version_number function @include/rix/pdf/Version.hpp:63"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/version-patch/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/version-patch/",
+      "source": "content/en/libraries/pdf/reference/functions/version-patch/index.md",
+      "source_sha256": "cc83e0c0f297375bd4266810bf00197df4c2547b5f0c421e3ba8659a6876f87a",
+      "heading_anchors": [
+        "api-rix-pdf-version-patch",
+        "example",
+        "declarations",
+        "version-patch"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::version_patch function @include/rix/pdf/Version.hpp:50"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/version/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/version/",
+      "source": "content/en/libraries/pdf/reference/functions/version/index.md",
+      "source_sha256": "a261592ea40b531143e3ecb400d5c98be51187d1eab266b46ff93d2850df1fae",
+      "heading_anchors": [
+        "api-rix-pdf-version",
+        "example",
+        "declarations",
+        "version"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::version function @include/rix/pdf/Version.hpp:29"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-character-width/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-character-width/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-character-width/index.md",
+      "source_sha256": "05828fc32499f0be5c7b8eae6cbdec796a5939c8c4935bcdfe0de4fc0a3cf4ae",
+      "heading_anchors": [
+        "api-rix-pdf-writer-character-width",
+        "declarations",
+        "character-width"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::character_width function @include/rix/pdf/writer/FontMetrics.hpp:51"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-escape-literal-string/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-escape-literal-string/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-escape-literal-string/index.md",
+      "source_sha256": "c7142b4905f654f579730d2af4f00004be75d9d5032747c07f56b309a1ec5a6e",
+      "heading_anchors": [
+        "api-rix-pdf-writer-escape-literal-string",
+        "declarations",
+        "escape-literal-string"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::escape_literal_string function @include/rix/pdf/writer/Escape.hpp:35"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-escape-name/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-escape-name/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-escape-name/index.md",
+      "source_sha256": "8b3762e884edd00b498455e9e2c7e1b94b922f86d1127b4b5a59bc5b315f5915",
+      "heading_anchors": [
+        "api-rix-pdf-writer-escape-name",
+        "declarations",
+        "escape-name"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::escape_name function @include/rix/pdf/writer/Escape.hpp:56"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-format-float/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-format-float/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-format-float/index.md",
+      "source_sha256": "2f998ea22b1205382d180e2730f8eb3f890333061b15f0051d57d9eaaeeb19bc",
+      "heading_anchors": [
+        "api-rix-pdf-writer-format-float",
+        "declarations",
+        "format-float"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::format_float function @include/rix/pdf/writer/FloatFormat.hpp:34"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-format-point/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-format-point/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-format-point/index.md",
+      "source_sha256": "0e4c15cda2c3c7d14c259ba20528a8912546e7a3f9b150dcc13395a80107ccd8",
+      "heading_anchors": [
+        "api-rix-pdf-writer-format-point",
+        "declarations",
+        "format-point"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::format_point function @include/rix/pdf/writer/FloatFormat.hpp:42"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-literal-string/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-literal-string/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-literal-string/index.md",
+      "source_sha256": "beea1b441f93420a219ee70e9b9ebdf7f83c143f7b68601711f4e163ba3c3c24",
+      "heading_anchors": [
+        "api-rix-pdf-writer-literal-string",
+        "declarations",
+        "literal-string"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::literal_string function @include/rix/pdf/writer/Escape.hpp:45"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-name/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-name/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-name/index.md",
+      "source_sha256": "0d5a2398f1fae59545a4bc0003bcaeb2dd538bafd79dfdc489a45b4e94e2a62c",
+      "heading_anchors": [
+        "api-rix-pdf-writer-name",
+        "declarations",
+        "name"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::name function @include/rix/pdf/writer/Escape.hpp:66"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-text-width/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-text-width/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-text-width/index.md",
+      "source_sha256": "7e7d0d5980de21850dfdd2187a9ae4230fa81fbf2a6b3d05ce2ac82e2260c0d3",
+      "heading_anchors": [
+        "api-rix-pdf-writer-text-width",
+        "declarations",
+        "text-width"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::text_width function @include/rix/pdf/writer/FontMetrics.hpp:63"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/functions/writer-wrap-text/",
+      "future_fr_route": "/fr/libraries/pdf/reference/functions/writer-wrap-text/",
+      "source": "content/en/libraries/pdf/reference/functions/writer-wrap-text/index.md",
+      "source_sha256": "37713fe2aad3a2b25e9349f2d809755e11427dcd5bc2268e6a92d064ccb7f19a",
+      "heading_anchors": [
+        "api-rix-pdf-writer-wrap-text",
+        "declarations",
+        "wrap-text"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::wrap_text function @include/rix/pdf/writer/FontMetrics.hpp:79"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/namespaces/",
+      "future_fr_route": "/fr/libraries/pdf/reference/namespaces/",
+      "source": "content/en/libraries/pdf/reference/namespaces/index.md",
+      "source_sha256": "5227018abea3ad475a748cc03be303061e055cb98f532b3a8aba2a4dd8ea2cb2",
+      "heading_anchors": [
+        "namespaces",
+        "rix",
+        "pdf",
+        "pdf-2",
+        "writer"
+      ],
+      "api_identity_keys": [
+        "rix namespace @include/rix/pdf.hpp:50",
+        "rix::pdf namespace @include/rix/pdf.hpp:50",
+        "pdf namespace @include/rix/pdf/pdf.hpp:53",
+        "rix::pdf::writer namespace @include/rix/pdf/writer/Escape.hpp:23"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/align/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/align/",
+      "source": "content/en/libraries/pdf/reference/types/align/index.md",
+      "source_sha256": "3477f6077f0fc6c100f6029020730a59b22805b8d9f950205f7a126725e9344c",
+      "heading_anchors": [
+        "api-rix-pdf-align",
+        "align",
+        "example",
+        "members",
+        "left",
+        "center",
+        "right",
+        "justify"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Align enum @include/rix/pdf/core/Align.hpp:28",
+        "rix::pdf::Align::Left enumerator @include/rix/pdf/core/Align.hpp:30",
+        "rix::pdf::Align::Center enumerator @include/rix/pdf/core/Align.hpp:31",
+        "rix::pdf::Align::Right enumerator @include/rix/pdf/core/Align.hpp:32",
+        "rix::pdf::Align::Justify enumerator @include/rix/pdf/core/Align.hpp:33"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/borderstyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/borderstyle/",
+      "source": "content/en/libraries/pdf/reference/types/borderstyle/index.md",
+      "source_sha256": "7cc276a7def7ed6f644d92d454a779ae296dfce228dd3873025869db8da04f42",
+      "heading_anchors": [
+        "api-rix-pdf-borderstyle",
+        "borderstyle",
+        "example",
+        "members",
+        "borderstyle-2",
+        "borderstyle-3",
+        "top",
+        "set-top",
+        "bottom",
+        "set-bottom",
+        "left",
+        "set-left",
+        "right",
+        "set-right",
+        "width",
+        "set-width",
+        "color",
+        "set-color",
+        "line-style",
+        "set-line-style",
+        "visible",
+        "all-sides",
+        "enable-all",
+        "disable-all",
+        "with-all-sides",
+        "with-no-sides",
+        "with-width",
+        "with-color",
+        "with-line-style",
+        "thin",
+        "none",
+        "equals"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::BorderStyle class @include/rix/pdf/document/BorderStyle.hpp:32",
+        "rix::pdf::BorderStyle::BorderStyle constructor @include/rix/pdf/document/BorderStyle.hpp:40",
+        "rix::pdf::BorderStyle::BorderStyle constructor @include/rix/pdf/document/BorderStyle.hpp:51",
+        "rix::pdf::BorderStyle::top method @include/rix/pdf/document/BorderStyle.hpp:66",
+        "rix::pdf::BorderStyle::set_top method @include/rix/pdf/document/BorderStyle.hpp:76",
+        "rix::pdf::BorderStyle::bottom method @include/rix/pdf/document/BorderStyle.hpp:86",
+        "rix::pdf::BorderStyle::set_bottom method @include/rix/pdf/document/BorderStyle.hpp:96",
+        "rix::pdf::BorderStyle::left method @include/rix/pdf/document/BorderStyle.hpp:106",
+        "rix::pdf::BorderStyle::set_left method @include/rix/pdf/document/BorderStyle.hpp:116",
+        "rix::pdf::BorderStyle::right method @include/rix/pdf/document/BorderStyle.hpp:126",
+        "rix::pdf::BorderStyle::set_right method @include/rix/pdf/document/BorderStyle.hpp:136",
+        "rix::pdf::BorderStyle::width method @include/rix/pdf/document/BorderStyle.hpp:146",
+        "rix::pdf::BorderStyle::set_width method @include/rix/pdf/document/BorderStyle.hpp:158",
+        "rix::pdf::BorderStyle::color method @include/rix/pdf/document/BorderStyle.hpp:168",
+        "rix::pdf::BorderStyle::set_color method @include/rix/pdf/document/BorderStyle.hpp:178",
+        "rix::pdf::BorderStyle::line_style method @include/rix/pdf/document/BorderStyle.hpp:188",
+        "rix::pdf::BorderStyle::set_line_style method @include/rix/pdf/document/BorderStyle.hpp:198",
+        "rix::pdf::BorderStyle::visible method @include/rix/pdf/document/BorderStyle.hpp:208",
+        "rix::pdf::BorderStyle::all_sides method @include/rix/pdf/document/BorderStyle.hpp:218",
+        "rix::pdf::BorderStyle::enable_all method @include/rix/pdf/document/BorderStyle.hpp:228",
+        "rix::pdf::BorderStyle::disable_all method @include/rix/pdf/document/BorderStyle.hpp:242",
+        "rix::pdf::BorderStyle::with_all_sides method @include/rix/pdf/document/BorderStyle.hpp:256",
+        "rix::pdf::BorderStyle::with_no_sides method @include/rix/pdf/document/BorderStyle.hpp:268",
+        "rix::pdf::BorderStyle::with_width method @include/rix/pdf/document/BorderStyle.hpp:281",
+        "rix::pdf::BorderStyle::with_color method @include/rix/pdf/document/BorderStyle.hpp:294",
+        "rix::pdf::BorderStyle::with_line_style method @include/rix/pdf/document/BorderStyle.hpp:307",
+        "rix::pdf::BorderStyle::thin method @include/rix/pdf/document/BorderStyle.hpp:320",
+        "rix::pdf::BorderStyle::none method @include/rix/pdf/document/BorderStyle.hpp:330",
+        "rix::pdf::BorderStyle::equals method @include/rix/pdf/document/BorderStyle.hpp:343"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/color/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/color/",
+      "source": "content/en/libraries/pdf/reference/types/color/index.md",
+      "source_sha256": "9e6b880b16cc57fd04f4b5c38ddb8c14fa2225084a99caf22bb621e2a6943c7f",
+      "heading_anchors": [
+        "api-rix-pdf-color",
+        "color",
+        "example",
+        "members",
+        "color-2",
+        "color-3",
+        "red",
+        "green",
+        "blue",
+        "set-red",
+        "set-green",
+        "set-blue",
+        "black",
+        "white",
+        "red-color",
+        "green-color",
+        "blue-color",
+        "gray",
+        "light-gray",
+        "from-hex",
+        "equals"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Color class @include/rix/pdf/core/Color.hpp:30",
+        "rix::pdf::Color::Color constructor @include/rix/pdf/core/Color.hpp:36",
+        "rix::pdf::Color::Color constructor @include/rix/pdf/core/Color.hpp:47",
+        "rix::pdf::Color::red method @include/rix/pdf/core/Color.hpp:59",
+        "rix::pdf::Color::green method @include/rix/pdf/core/Color.hpp:69",
+        "rix::pdf::Color::blue method @include/rix/pdf/core/Color.hpp:79",
+        "rix::pdf::Color::set_red method @include/rix/pdf/core/Color.hpp:89",
+        "rix::pdf::Color::set_green method @include/rix/pdf/core/Color.hpp:99",
+        "rix::pdf::Color::set_blue method @include/rix/pdf/core/Color.hpp:109",
+        "rix::pdf::Color::black method @include/rix/pdf/core/Color.hpp:119",
+        "rix::pdf::Color::white method @include/rix/pdf/core/Color.hpp:129",
+        "rix::pdf::Color::red_color method @include/rix/pdf/core/Color.hpp:139",
+        "rix::pdf::Color::green_color method @include/rix/pdf/core/Color.hpp:149",
+        "rix::pdf::Color::blue_color method @include/rix/pdf/core/Color.hpp:159",
+        "rix::pdf::Color::gray method @include/rix/pdf/core/Color.hpp:169",
+        "rix::pdf::Color::light_gray method @include/rix/pdf/core/Color.hpp:179",
+        "rix::pdf::Color::from_hex method @include/rix/pdf/core/Color.hpp:196",
+        "rix::pdf::Color::equals method @include/rix/pdf/core/Color.hpp:210"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/document/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/document/",
+      "source": "content/en/libraries/pdf/reference/types/document/index.md",
+      "source_sha256": "64eabc2b34686e8745947befd6d2cf9db4c8af36dd5ca93c91c0ea2522171ce1",
+      "heading_anchors": [
+        "api-rix-pdf-document",
+        "document",
+        "example",
+        "members",
+        "document-2",
+        "document-3",
+        "default-page-size",
+        "set-default-page-size",
+        "default-margins",
+        "set-default-margins",
+        "add-page",
+        "add-page-2",
+        "add-page-3",
+        "page",
+        "page-2",
+        "pages",
+        "pages-2",
+        "page-count",
+        "empty",
+        "clear-pages",
+        "metadata",
+        "metadata-2",
+        "set-metadata",
+        "set-title",
+        "set-author",
+        "set-subject",
+        "set-creator",
+        "set-keywords"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Document class @include/rix/pdf/document/Document.hpp:37",
+        "rix::pdf::Document::Document constructor @include/rix/pdf/document/Document.hpp:43",
+        "rix::pdf::Document::Document constructor @include/rix/pdf/document/Document.hpp:51",
+        "rix::pdf::Document::default_page_size method @include/rix/pdf/document/Document.hpp:60",
+        "rix::pdf::Document::set_default_page_size method @include/rix/pdf/document/Document.hpp:68",
+        "rix::pdf::Document::default_margins method @include/rix/pdf/document/Document.hpp:75",
+        "rix::pdf::Document::set_default_margins method @include/rix/pdf/document/Document.hpp:83",
+        "rix::pdf::Document::add_page method @include/rix/pdf/document/Document.hpp:90",
+        "rix::pdf::Document::add_page method @include/rix/pdf/document/Document.hpp:98",
+        "rix::pdf::Document::add_page method @include/rix/pdf/document/Document.hpp:107",
+        "rix::pdf::Document::page method @include/rix/pdf/document/Document.hpp:115",
+        "rix::pdf::Document::page method @include/rix/pdf/document/Document.hpp:123",
+        "rix::pdf::Document::pages method @include/rix/pdf/document/Document.hpp:130",
+        "rix::pdf::Document::pages method @include/rix/pdf/document/Document.hpp:137",
+        "rix::pdf::Document::page_count method @include/rix/pdf/document/Document.hpp:144",
+        "rix::pdf::Document::empty method @include/rix/pdf/document/Document.hpp:151",
+        "rix::pdf::Document::clear_pages method @include/rix/pdf/document/Document.hpp:156",
+        "rix::pdf::Document::metadata method @include/rix/pdf/document/Document.hpp:163",
+        "rix::pdf::Document::metadata method @include/rix/pdf/document/Document.hpp:170",
+        "rix::pdf::Document::set_metadata method @include/rix/pdf/document/Document.hpp:178",
+        "rix::pdf::Document::set_title method @include/rix/pdf/document/Document.hpp:186",
+        "rix::pdf::Document::set_author method @include/rix/pdf/document/Document.hpp:194",
+        "rix::pdf::Document::set_subject method @include/rix/pdf/document/Document.hpp:202",
+        "rix::pdf::Document::set_creator method @include/rix/pdf/document/Document.hpp:210",
+        "rix::pdf::Document::set_keywords method @include/rix/pdf/document/Document.hpp:218"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/font/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/font/",
+      "source": "content/en/libraries/pdf/reference/types/font/index.md",
+      "source_sha256": "cf29c7308c7a172f7d05a7610311803784ba0f88653b9ea9dc8c784a62f67d17",
+      "heading_anchors": [
+        "api-rix-pdf-font",
+        "font",
+        "example",
+        "members",
+        "helvetica",
+        "helveticabold",
+        "helveticaoblique",
+        "helveticaboldoblique",
+        "times",
+        "timesbold",
+        "timesitalic",
+        "timesbolditalic",
+        "courier",
+        "courierbold",
+        "courieroblique",
+        "courierboldoblique",
+        "symbol",
+        "zapfdingbats"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Font enum @include/rix/pdf/core/Font.hpp:54",
+        "rix::pdf::Font::Helvetica enumerator @include/rix/pdf/core/Font.hpp:56",
+        "rix::pdf::Font::HelveticaBold enumerator @include/rix/pdf/core/Font.hpp:57",
+        "rix::pdf::Font::HelveticaOblique enumerator @include/rix/pdf/core/Font.hpp:58",
+        "rix::pdf::Font::HelveticaBoldOblique enumerator @include/rix/pdf/core/Font.hpp:59",
+        "rix::pdf::Font::Times enumerator @include/rix/pdf/core/Font.hpp:61",
+        "rix::pdf::Font::TimesBold enumerator @include/rix/pdf/core/Font.hpp:62",
+        "rix::pdf::Font::TimesItalic enumerator @include/rix/pdf/core/Font.hpp:63",
+        "rix::pdf::Font::TimesBoldItalic enumerator @include/rix/pdf/core/Font.hpp:64",
+        "rix::pdf::Font::Courier enumerator @include/rix/pdf/core/Font.hpp:66",
+        "rix::pdf::Font::CourierBold enumerator @include/rix/pdf/core/Font.hpp:67",
+        "rix::pdf::Font::CourierOblique enumerator @include/rix/pdf/core/Font.hpp:68",
+        "rix::pdf::Font::CourierBoldOblique enumerator @include/rix/pdf/core/Font.hpp:69",
+        "rix::pdf::Font::Symbol enumerator @include/rix/pdf/core/Font.hpp:71",
+        "rix::pdf::Font::ZapfDingbats enumerator @include/rix/pdf/core/Font.hpp:72"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/fontfamily/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/fontfamily/",
+      "source": "content/en/libraries/pdf/reference/types/fontfamily/index.md",
+      "source_sha256": "e3519ed80421788047420542040942586294443abdeb862a7b0db40129c00c34",
+      "heading_anchors": [
+        "api-rix-pdf-fontfamily",
+        "fontfamily",
+        "example",
+        "members",
+        "helvetica",
+        "times",
+        "courier",
+        "symbol",
+        "zapfdingbats"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::FontFamily enum @include/rix/pdf/core/Font.hpp:28",
+        "rix::pdf::FontFamily::Helvetica enumerator @include/rix/pdf/core/Font.hpp:30",
+        "rix::pdf::FontFamily::Times enumerator @include/rix/pdf/core/Font.hpp:31",
+        "rix::pdf::FontFamily::Courier enumerator @include/rix/pdf/core/Font.hpp:32",
+        "rix::pdf::FontFamily::Symbol enumerator @include/rix/pdf/core/Font.hpp:33",
+        "rix::pdf::FontFamily::ZapfDingbats enumerator @include/rix/pdf/core/Font.hpp:34"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/fontstyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/fontstyle/",
+      "source": "content/en/libraries/pdf/reference/types/fontstyle/index.md",
+      "source_sha256": "3e8e8f30823abb7a24ebb9dcb6a2148b7062c37a2d0e27667eb34a567fca0524",
+      "heading_anchors": [
+        "api-rix-pdf-fontstyle",
+        "fontstyle",
+        "example",
+        "members",
+        "regular",
+        "bold",
+        "italic",
+        "bolditalic"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::FontStyle enum @include/rix/pdf/core/Font.hpp:40",
+        "rix::pdf::FontStyle::Regular enumerator @include/rix/pdf/core/Font.hpp:42",
+        "rix::pdf::FontStyle::Bold enumerator @include/rix/pdf/core/Font.hpp:43",
+        "rix::pdf::FontStyle::Italic enumerator @include/rix/pdf/core/Font.hpp:44",
+        "rix::pdf::FontStyle::BoldItalic enumerator @include/rix/pdf/core/Font.hpp:45"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/image/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/image/",
+      "source": "content/en/libraries/pdf/reference/types/image/index.md",
+      "source_sha256": "7d636f669887aca25c7db6209be677cccb102cb7716495a4b15195e5c9d30d9e",
+      "heading_anchors": [
+        "api-rix-pdf-image",
+        "image",
+        "example",
+        "members",
+        "image-2",
+        "image-3",
+        "load-jpeg",
+        "from-jpeg-bytes",
+        "valid",
+        "format",
+        "data",
+        "width",
+        "height",
+        "components",
+        "color-space",
+        "aspect-ratio",
+        "grayscale",
+        "rgb",
+        "cmyk"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Image class @include/rix/pdf/document/Image.hpp:56",
+        "rix::pdf::Image::Image constructor @include/rix/pdf/document/Image.hpp:62",
+        "rix::pdf::Image::Image constructor @include/rix/pdf/document/Image.hpp:73",
+        "rix::pdf::Image::load_jpeg method @include/rix/pdf/document/Image.hpp:86",
+        "rix::pdf::Image::from_jpeg_bytes method @include/rix/pdf/document/Image.hpp:95",
+        "rix::pdf::Image::valid method @include/rix/pdf/document/Image.hpp:103",
+        "rix::pdf::Image::format method @include/rix/pdf/document/Image.hpp:110",
+        "rix::pdf::Image::data method @include/rix/pdf/document/Image.hpp:117",
+        "rix::pdf::Image::width method @include/rix/pdf/document/Image.hpp:124",
+        "rix::pdf::Image::height method @include/rix/pdf/document/Image.hpp:131",
+        "rix::pdf::Image::components method @include/rix/pdf/document/Image.hpp:140",
+        "rix::pdf::Image::color_space method @include/rix/pdf/document/Image.hpp:147",
+        "rix::pdf::Image::aspect_ratio method @include/rix/pdf/document/Image.hpp:154",
+        "rix::pdf::Image::grayscale method @include/rix/pdf/document/Image.hpp:161",
+        "rix::pdf::Image::rgb method @include/rix/pdf/document/Image.hpp:168",
+        "rix::pdf::Image::cmyk method @include/rix/pdf/document/Image.hpp:175"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/imagecolorspace/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/imagecolorspace/",
+      "source": "content/en/libraries/pdf/reference/types/imagecolorspace/index.md",
+      "source_sha256": "6fbdf78d70dc7d5e363d40acedbac3f4415b2adbe8a6947b2100eb95ce2c6f10",
+      "heading_anchors": [
+        "api-rix-pdf-imagecolorspace",
+        "imagecolorspace",
+        "example",
+        "members",
+        "devicegray",
+        "devicergb",
+        "devicecmyk"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::ImageColorSpace enum @include/rix/pdf/document/Image.hpp:42",
+        "rix::pdf::ImageColorSpace::DeviceGray enumerator @include/rix/pdf/document/Image.hpp:44",
+        "rix::pdf::ImageColorSpace::DeviceRGB enumerator @include/rix/pdf/document/Image.hpp:45",
+        "rix::pdf::ImageColorSpace::DeviceCMYK enumerator @include/rix/pdf/document/Image.hpp:46"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/imageformat/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/imageformat/",
+      "source": "content/en/libraries/pdf/reference/types/imageformat/index.md",
+      "source_sha256": "1ce1fb918fdf90d76e178c8a2a73aa9f6075d2a26787f4b6448858622cab1e39",
+      "heading_anchors": [
+        "api-rix-pdf-imageformat",
+        "imageformat",
+        "example",
+        "members",
+        "jpeg"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::ImageFormat enum @include/rix/pdf/document/Image.hpp:34",
+        "rix::pdf::ImageFormat::Jpeg enumerator @include/rix/pdf/document/Image.hpp:36"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/linestyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/linestyle/",
+      "source": "content/en/libraries/pdf/reference/types/linestyle/index.md",
+      "source_sha256": "0b1121c20163d9758d0258c2965103dc792f4ef514fd947ecd83d31d5f8bd521",
+      "heading_anchors": [
+        "api-rix-pdf-linestyle",
+        "linestyle",
+        "example",
+        "members",
+        "solid",
+        "dashed",
+        "dotted"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::LineStyle enum @include/rix/pdf/core/LineStyle.hpp:28",
+        "rix::pdf::LineStyle::Solid enumerator @include/rix/pdf/core/LineStyle.hpp:30",
+        "rix::pdf::LineStyle::Dashed enumerator @include/rix/pdf/core/LineStyle.hpp:31",
+        "rix::pdf::LineStyle::Dotted enumerator @include/rix/pdf/core/LineStyle.hpp:32"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/margins/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/margins/",
+      "source": "content/en/libraries/pdf/reference/types/margins/index.md",
+      "source_sha256": "86c1cd36cad13e0529dbb1d94639d963359db61a4225383debf16f20b4dbec53",
+      "heading_anchors": [
+        "api-rix-pdf-margins",
+        "margins",
+        "example",
+        "members",
+        "margins-2",
+        "margins-3",
+        "margins-4",
+        "top",
+        "bottom",
+        "left",
+        "right",
+        "set-top",
+        "set-bottom",
+        "set-left",
+        "set-right",
+        "one-inch",
+        "none",
+        "from-inches",
+        "from-millimeters",
+        "empty",
+        "horizontal",
+        "vertical",
+        "equals"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Margins class @include/rix/pdf/core/Margins.hpp:30",
+        "rix::pdf::Margins::Margins constructor @include/rix/pdf/core/Margins.hpp:38",
+        "rix::pdf::Margins::Margins constructor @include/rix/pdf/core/Margins.hpp:45",
+        "rix::pdf::Margins::Margins constructor @include/rix/pdf/core/Margins.hpp:63",
+        "rix::pdf::Margins::top method @include/rix/pdf/core/Margins.hpp:80",
+        "rix::pdf::Margins::bottom method @include/rix/pdf/core/Margins.hpp:90",
+        "rix::pdf::Margins::left method @include/rix/pdf/core/Margins.hpp:100",
+        "rix::pdf::Margins::right method @include/rix/pdf/core/Margins.hpp:110",
+        "rix::pdf::Margins::set_top method @include/rix/pdf/core/Margins.hpp:120",
+        "rix::pdf::Margins::set_bottom method @include/rix/pdf/core/Margins.hpp:130",
+        "rix::pdf::Margins::set_left method @include/rix/pdf/core/Margins.hpp:140",
+        "rix::pdf::Margins::set_right method @include/rix/pdf/core/Margins.hpp:150",
+        "rix::pdf::Margins::one_inch method @include/rix/pdf/core/Margins.hpp:160",
+        "rix::pdf::Margins::none method @include/rix/pdf/core/Margins.hpp:170",
+        "rix::pdf::Margins::from_inches method @include/rix/pdf/core/Margins.hpp:184",
+        "rix::pdf::Margins::from_millimeters method @include/rix/pdf/core/Margins.hpp:206",
+        "rix::pdf::Margins::empty method @include/rix/pdf/core/Margins.hpp:224",
+        "rix::pdf::Margins::horizontal method @include/rix/pdf/core/Margins.hpp:237",
+        "rix::pdf::Margins::vertical method @include/rix/pdf/core/Margins.hpp:247",
+        "rix::pdf::Margins::equals method @include/rix/pdf/core/Margins.hpp:258"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/metadata/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/metadata/",
+      "source": "content/en/libraries/pdf/reference/types/metadata/index.md",
+      "source_sha256": "0426bb71ddbd09fcd16191c1cd0a6f97ab7aa219f9478bbad8c2c21ee2a5b164",
+      "heading_anchors": [
+        "api-rix-pdf-metadata",
+        "metadata",
+        "example",
+        "members",
+        "metadata-2",
+        "title",
+        "set-title",
+        "author",
+        "set-author",
+        "subject",
+        "set-subject",
+        "creator",
+        "set-creator",
+        "keywords",
+        "set-keywords",
+        "clear",
+        "empty"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Metadata class @include/rix/pdf/document/Metadata.hpp:31",
+        "rix::pdf::Metadata::Metadata constructor @include/rix/pdf/document/Metadata.hpp:39",
+        "rix::pdf::Metadata::title method @include/rix/pdf/document/Metadata.hpp:46",
+        "rix::pdf::Metadata::set_title method @include/rix/pdf/document/Metadata.hpp:53",
+        "rix::pdf::Metadata::author method @include/rix/pdf/document/Metadata.hpp:60",
+        "rix::pdf::Metadata::set_author method @include/rix/pdf/document/Metadata.hpp:67",
+        "rix::pdf::Metadata::subject method @include/rix/pdf/document/Metadata.hpp:74",
+        "rix::pdf::Metadata::set_subject method @include/rix/pdf/document/Metadata.hpp:81",
+        "rix::pdf::Metadata::creator method @include/rix/pdf/document/Metadata.hpp:88",
+        "rix::pdf::Metadata::set_creator method @include/rix/pdf/document/Metadata.hpp:97",
+        "rix::pdf::Metadata::keywords method @include/rix/pdf/document/Metadata.hpp:104",
+        "rix::pdf::Metadata::set_keywords method @include/rix/pdf/document/Metadata.hpp:111",
+        "rix::pdf::Metadata::clear method @include/rix/pdf/document/Metadata.hpp:118",
+        "rix::pdf::Metadata::empty method @include/rix/pdf/document/Metadata.hpp:127"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/page/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/page/",
+      "source": "content/en/libraries/pdf/reference/types/page/index.md",
+      "source_sha256": "08c4e7ec929b01e1264ecd4472b63d3c652bfb85107a9ac4e1eda789445bc558",
+      "heading_anchors": [
+        "api-rix-pdf-page",
+        "page",
+        "example",
+        "members",
+        "page-2",
+        "size",
+        "margins",
+        "width",
+        "height",
+        "content-width",
+        "content-height",
+        "x-left",
+        "x-right",
+        "y-top",
+        "y-bottom",
+        "text",
+        "text-aligned",
+        "paragraph",
+        "heading",
+        "line",
+        "rect",
+        "fill-rect",
+        "fill-stroke-rect",
+        "circle",
+        "hrule",
+        "image",
+        "image-fit",
+        "table",
+        "page-number",
+        "content-stream",
+        "fonts",
+        "images",
+        "font-index"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Page class @include/rix/pdf/document/Page.hpp:44",
+        "rix::pdf::Page::Page constructor @include/rix/pdf/document/Page.hpp:53",
+        "rix::pdf::Page::size method @include/rix/pdf/document/Page.hpp:62",
+        "rix::pdf::Page::margins method @include/rix/pdf/document/Page.hpp:69",
+        "rix::pdf::Page::width method @include/rix/pdf/document/Page.hpp:76",
+        "rix::pdf::Page::height method @include/rix/pdf/document/Page.hpp:83",
+        "rix::pdf::Page::content_width method @include/rix/pdf/document/Page.hpp:90",
+        "rix::pdf::Page::content_height method @include/rix/pdf/document/Page.hpp:97",
+        "rix::pdf::Page::x_left method @include/rix/pdf/document/Page.hpp:104",
+        "rix::pdf::Page::x_right method @include/rix/pdf/document/Page.hpp:111",
+        "rix::pdf::Page::y_top method @include/rix/pdf/document/Page.hpp:118",
+        "rix::pdf::Page::y_bottom method @include/rix/pdf/document/Page.hpp:125",
+        "rix::pdf::Page::text method @include/rix/pdf/document/Page.hpp:136",
+        "rix::pdf::Page::text_aligned method @include/rix/pdf/document/Page.hpp:153",
+        "rix::pdf::Page::paragraph method @include/rix/pdf/document/Page.hpp:172",
+        "rix::pdf::Page::heading method @include/rix/pdf/document/Page.hpp:190",
+        "rix::pdf::Page::line method @include/rix/pdf/document/Page.hpp:202",
+        "rix::pdf::Page::rect method @include/rix/pdf/document/Page.hpp:216",
+        "rix::pdf::Page::fill_rect method @include/rix/pdf/document/Page.hpp:229",
+        "rix::pdf::Page::fill_stroke_rect method @include/rix/pdf/document/Page.hpp:241",
+        "rix::pdf::Page::circle method @include/rix/pdf/document/Page.hpp:255",
+        "rix::pdf::Page::hrule method @include/rix/pdf/document/Page.hpp:268",
+        "rix::pdf::Page::image method @include/rix/pdf/document/Page.hpp:280",
+        "rix::pdf::Page::image_fit method @include/rix/pdf/document/Page.hpp:292",
+        "rix::pdf::Page::table method @include/rix/pdf/document/Page.hpp:307",
+        "rix::pdf::Page::page_number method @include/rix/pdf/document/Page.hpp:317",
+        "rix::pdf::Page::content_stream method @include/rix/pdf/document/Page.hpp:328",
+        "rix::pdf::Page::fonts method @include/rix/pdf/document/Page.hpp:335",
+        "rix::pdf::Page::images method @include/rix/pdf/document/Page.hpp:342",
+        "rix::pdf::Page::font_index method @include/rix/pdf/document/Page.hpp:350"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pagesize/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pagesize/",
+      "source": "content/en/libraries/pdf/reference/types/pagesize/index.md",
+      "source_sha256": "cd037f81976a07725fee53fab17001fb6e4bdbed1a8d8cd376af4510f78ae244",
+      "heading_anchors": [
+        "api-rix-pdf-pagesize",
+        "pagesize",
+        "example",
+        "members",
+        "pagesize-2",
+        "pagesize-3",
+        "width",
+        "height",
+        "set-width",
+        "set-height",
+        "valid",
+        "landscape",
+        "portrait",
+        "as-landscape",
+        "as-portrait",
+        "equals",
+        "a4",
+        "a3",
+        "letter",
+        "legal",
+        "custom",
+        "from-inches",
+        "from-millimeters"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PageSize class @include/rix/pdf/core/PageSize.hpp:30",
+        "rix::pdf::PageSize::PageSize constructor @include/rix/pdf/core/PageSize.hpp:36",
+        "rix::pdf::PageSize::PageSize constructor @include/rix/pdf/core/PageSize.hpp:46",
+        "rix::pdf::PageSize::width method @include/rix/pdf/core/PageSize.hpp:57",
+        "rix::pdf::PageSize::height method @include/rix/pdf/core/PageSize.hpp:67",
+        "rix::pdf::PageSize::set_width method @include/rix/pdf/core/PageSize.hpp:79",
+        "rix::pdf::PageSize::set_height method @include/rix/pdf/core/PageSize.hpp:91",
+        "rix::pdf::PageSize::valid method @include/rix/pdf/core/PageSize.hpp:101",
+        "rix::pdf::PageSize::landscape method @include/rix/pdf/core/PageSize.hpp:111",
+        "rix::pdf::PageSize::portrait method @include/rix/pdf/core/PageSize.hpp:121",
+        "rix::pdf::PageSize::as_landscape method @include/rix/pdf/core/PageSize.hpp:131",
+        "rix::pdf::PageSize::as_portrait method @include/rix/pdf/core/PageSize.hpp:143",
+        "rix::pdf::PageSize::equals method @include/rix/pdf/core/PageSize.hpp:156",
+        "rix::pdf::PageSize::A4 method @include/rix/pdf/core/PageSize.hpp:167",
+        "rix::pdf::PageSize::A3 method @include/rix/pdf/core/PageSize.hpp:177",
+        "rix::pdf::PageSize::Letter method @include/rix/pdf/core/PageSize.hpp:187",
+        "rix::pdf::PageSize::Legal method @include/rix/pdf/core/PageSize.hpp:197",
+        "rix::pdf::PageSize::custom method @include/rix/pdf/core/PageSize.hpp:209",
+        "rix::pdf::PageSize::from_inches method @include/rix/pdf/core/PageSize.hpp:223",
+        "rix::pdf::PageSize::from_millimeters method @include/rix/pdf/core/PageSize.hpp:239"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-align/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-align/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-align/index.md",
+      "source_sha256": "574ca7457b6fa14b0ada7a797cc806daa114ff15fefa17e89c0adcb89cd09355",
+      "heading_anchors": [
+        "api-pdf-align",
+        "align",
+        "members",
+        "left",
+        "center",
+        "right",
+        "justify"
+      ],
+      "api_identity_keys": [
+        "pdf::Align enum @include/rix/pdf/pdf.hpp:73",
+        "pdf::Align::Left enumerator @include/rix/pdf/pdf.hpp:75",
+        "pdf::Align::Center enumerator @include/rix/pdf/pdf.hpp:76",
+        "pdf::Align::Right enumerator @include/rix/pdf/pdf.hpp:77",
+        "pdf::Align::Justify enumerator @include/rix/pdf/pdf.hpp:78"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-borderstyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-borderstyle/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-borderstyle/index.md",
+      "source_sha256": "099d20d6a1bde6272ed57294b131a6709cb2581e4f27725d2310649cdb56a20b",
+      "heading_anchors": [
+        "api-pdf-borderstyle",
+        "borderstyle",
+        "members",
+        "top",
+        "bottom",
+        "left",
+        "right",
+        "width",
+        "color"
+      ],
+      "api_identity_keys": [
+        "pdf::BorderStyle struct @include/rix/pdf/pdf.hpp:139",
+        "pdf::BorderStyle::top field @include/rix/pdf/pdf.hpp:141",
+        "pdf::BorderStyle::bottom field @include/rix/pdf/pdf.hpp:142",
+        "pdf::BorderStyle::left field @include/rix/pdf/pdf.hpp:143",
+        "pdf::BorderStyle::right field @include/rix/pdf/pdf.hpp:144",
+        "pdf::BorderStyle::width field @include/rix/pdf/pdf.hpp:145",
+        "pdf::BorderStyle::color field @include/rix/pdf/pdf.hpp:146"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-color/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-color/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-color/index.md",
+      "source_sha256": "fca5edca893fdd3f97989797ce3f438643818ff1a716f9b93d850f2ae786b3a3",
+      "heading_anchors": [
+        "api-pdf-color",
+        "color",
+        "members",
+        "b",
+        "g",
+        "r",
+        "black",
+        "white",
+        "red",
+        "green",
+        "blue",
+        "gray",
+        "lightgray",
+        "from-hex"
+      ],
+      "api_identity_keys": [
+        "pdf::Color struct @include/rix/pdf/pdf.hpp:89",
+        "pdf::Color::b field @include/rix/pdf/pdf.hpp:91",
+        "pdf::Color::g field @include/rix/pdf/pdf.hpp:91",
+        "pdf::Color::r field @include/rix/pdf/pdf.hpp:91",
+        "pdf::Color::black method @include/rix/pdf/pdf.hpp:93",
+        "pdf::Color::white method @include/rix/pdf/pdf.hpp:94",
+        "pdf::Color::red method @include/rix/pdf/pdf.hpp:95",
+        "pdf::Color::green method @include/rix/pdf/pdf.hpp:96",
+        "pdf::Color::blue method @include/rix/pdf/pdf.hpp:97",
+        "pdf::Color::gray method @include/rix/pdf/pdf.hpp:98",
+        "pdf::Color::lightgray method @include/rix/pdf/pdf.hpp:99",
+        "pdf::Color::from_hex method @include/rix/pdf/pdf.hpp:100"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-document/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-document/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-document/index.md",
+      "source_sha256": "b362b1075792e8600fda2181885b7bf23c21a86fe9a94c53799281f0c8cc565f",
+      "heading_anchors": [
+        "api-pdf-document",
+        "document",
+        "members",
+        "document-2",
+        "add-page",
+        "add-page-2",
+        "page",
+        "page-count",
+        "set-title",
+        "set-author",
+        "set-subject",
+        "set-keywords",
+        "set-creator",
+        "to-string",
+        "save"
+      ],
+      "api_identity_keys": [
+        "pdf::Document class @include/rix/pdf/pdf.hpp:880",
+        "pdf::Document::Document constructor @include/rix/pdf/pdf.hpp:883",
+        "pdf::Document::add_page method @include/rix/pdf/pdf.hpp:888",
+        "pdf::Document::add_page method @include/rix/pdf/pdf.hpp:895",
+        "pdf::Document::page method @include/rix/pdf/pdf.hpp:902",
+        "pdf::Document::page_count method @include/rix/pdf/pdf.hpp:903",
+        "pdf::Document::set_title method @include/rix/pdf/pdf.hpp:905",
+        "pdf::Document::set_author method @include/rix/pdf/pdf.hpp:910",
+        "pdf::Document::set_subject method @include/rix/pdf/pdf.hpp:915",
+        "pdf::Document::set_keywords method @include/rix/pdf/pdf.hpp:920",
+        "pdf::Document::set_creator method @include/rix/pdf/pdf.hpp:925",
+        "pdf::Document::to_string method @include/rix/pdf/pdf.hpp:932",
+        "pdf::Document::save method @include/rix/pdf/pdf.hpp:1138"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-font/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-font/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-font/index.md",
+      "source_sha256": "34ef9e4e35f09187e3c4d3325d34f75e3909f10541e3901172be30c7f401838f",
+      "heading_anchors": [
+        "api-pdf-font",
+        "font",
+        "members",
+        "helvetica",
+        "helveticabold",
+        "helveticaoblique",
+        "helveticaboldoblique",
+        "times",
+        "timesbold",
+        "timesitalic",
+        "timesbolditalic",
+        "courier",
+        "courierbold",
+        "courieroblique",
+        "courierboldoblique",
+        "symbol",
+        "zapfdingbats"
+      ],
+      "api_identity_keys": [
+        "pdf::Font enum @include/rix/pdf/pdf.hpp:55",
+        "pdf::Font::Helvetica enumerator @include/rix/pdf/pdf.hpp:57",
+        "pdf::Font::HelveticaBold enumerator @include/rix/pdf/pdf.hpp:58",
+        "pdf::Font::HelveticaOblique enumerator @include/rix/pdf/pdf.hpp:59",
+        "pdf::Font::HelveticaBoldOblique enumerator @include/rix/pdf/pdf.hpp:60",
+        "pdf::Font::Times enumerator @include/rix/pdf/pdf.hpp:61",
+        "pdf::Font::TimesBold enumerator @include/rix/pdf/pdf.hpp:62",
+        "pdf::Font::TimesItalic enumerator @include/rix/pdf/pdf.hpp:63",
+        "pdf::Font::TimesBoldItalic enumerator @include/rix/pdf/pdf.hpp:64",
+        "pdf::Font::Courier enumerator @include/rix/pdf/pdf.hpp:65",
+        "pdf::Font::CourierBold enumerator @include/rix/pdf/pdf.hpp:66",
+        "pdf::Font::CourierOblique enumerator @include/rix/pdf/pdf.hpp:67",
+        "pdf::Font::CourierBoldOblique enumerator @include/rix/pdf/pdf.hpp:68",
+        "pdf::Font::Symbol enumerator @include/rix/pdf/pdf.hpp:69",
+        "pdf::Font::ZapfDingbats enumerator @include/rix/pdf/pdf.hpp:70"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-image/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-image/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-image/index.md",
+      "source_sha256": "cb50f344de10cc4fe626f534cb9a11086e028b7fc26ab4e885d4643da50bf79c",
+      "heading_anchors": [
+        "api-pdf-image",
+        "image",
+        "members",
+        "data",
+        "width",
+        "height",
+        "components",
+        "load-jpeg",
+        "from-jpeg-bytes"
+      ],
+      "api_identity_keys": [
+        "pdf::Image struct @include/rix/pdf/pdf.hpp:373",
+        "pdf::Image::data field @include/rix/pdf/pdf.hpp:375",
+        "pdf::Image::width field @include/rix/pdf/pdf.hpp:376",
+        "pdf::Image::height field @include/rix/pdf/pdf.hpp:377",
+        "pdf::Image::components field @include/rix/pdf/pdf.hpp:378",
+        "pdf::Image::load_jpeg method @include/rix/pdf/pdf.hpp:381",
+        "pdf::Image::from_jpeg_bytes method @include/rix/pdf/pdf.hpp:395"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-linestyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-linestyle/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-linestyle/index.md",
+      "source_sha256": "c6a5d7992c016898bb39a7ab43371390446d29369ac03cb0f14b55ce8b1a8f4b",
+      "heading_anchors": [
+        "api-pdf-linestyle",
+        "linestyle",
+        "members",
+        "solid",
+        "dashed",
+        "dotted"
+      ],
+      "api_identity_keys": [
+        "pdf::LineStyle enum @include/rix/pdf/pdf.hpp:81",
+        "pdf::LineStyle::Solid enumerator @include/rix/pdf/pdf.hpp:83",
+        "pdf::LineStyle::Dashed enumerator @include/rix/pdf/pdf.hpp:84",
+        "pdf::LineStyle::Dotted enumerator @include/rix/pdf/pdf.hpp:85"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-margins/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-margins/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-margins/index.md",
+      "source_sha256": "3b562489ddc842e080e2fe06166eca67e18642a8dc4b899928f598d1820dc534",
+      "heading_anchors": [
+        "api-pdf-margins",
+        "margins",
+        "members",
+        "top",
+        "bottom",
+        "left",
+        "right"
+      ],
+      "api_identity_keys": [
+        "pdf::Margins struct @include/rix/pdf/pdf.hpp:123",
+        "pdf::Margins::top field @include/rix/pdf/pdf.hpp:125",
+        "pdf::Margins::bottom field @include/rix/pdf/pdf.hpp:126",
+        "pdf::Margins::left field @include/rix/pdf/pdf.hpp:127",
+        "pdf::Margins::right field @include/rix/pdf/pdf.hpp:128"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-metadata/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-metadata/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-metadata/index.md",
+      "source_sha256": "b2a02f0b420e2bdd9080e6ee8b4b02723f9581c0e6cec87cf145eca31987ddf2",
+      "heading_anchors": [
+        "api-pdf-metadata",
+        "metadata",
+        "members",
+        "title",
+        "author",
+        "subject",
+        "creator",
+        "keywords"
+      ],
+      "api_identity_keys": [
+        "pdf::Metadata struct @include/rix/pdf/pdf.hpp:871",
+        "pdf::Metadata::title field @include/rix/pdf/pdf.hpp:873",
+        "pdf::Metadata::author field @include/rix/pdf/pdf.hpp:874",
+        "pdf::Metadata::subject field @include/rix/pdf/pdf.hpp:875",
+        "pdf::Metadata::creator field @include/rix/pdf/pdf.hpp:876",
+        "pdf::Metadata::keywords field @include/rix/pdf/pdf.hpp:877"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-page/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-page/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-page/index.md",
+      "source_sha256": "cdfd7b7ad651d068d58213c127dd013c6c339cc677345d6169e7ec854921f133",
+      "heading_anchors": [
+        "api-pdf-page",
+        "page",
+        "members",
+        "page-2",
+        "width",
+        "height",
+        "content-width",
+        "content-height",
+        "x-left",
+        "x-right",
+        "y-top",
+        "y-bottom",
+        "text",
+        "text-aligned",
+        "paragraph",
+        "heading",
+        "line",
+        "rect",
+        "fill-rect",
+        "fill-stroke-rect",
+        "circle",
+        "hrule",
+        "image",
+        "image-fit",
+        "draw-table",
+        "page-number",
+        "stream",
+        "fonts",
+        "images",
+        "image-count",
+        "font-index"
+      ],
+      "api_identity_keys": [
+        "pdf::Page class @include/rix/pdf/pdf.hpp:465",
+        "pdf::Page::Page constructor @include/rix/pdf/pdf.hpp:468",
+        "pdf::Page::width method @include/rix/pdf/pdf.hpp:471",
+        "pdf::Page::height method @include/rix/pdf/pdf.hpp:472",
+        "pdf::Page::content_width method @include/rix/pdf/pdf.hpp:474",
+        "pdf::Page::content_height method @include/rix/pdf/pdf.hpp:478",
+        "pdf::Page::x_left method @include/rix/pdf/pdf.hpp:482",
+        "pdf::Page::x_right method @include/rix/pdf/pdf.hpp:483",
+        "pdf::Page::y_top method @include/rix/pdf/pdf.hpp:484",
+        "pdf::Page::y_bottom method @include/rix/pdf/pdf.hpp:485",
+        "pdf::Page::text method @include/rix/pdf/pdf.hpp:488",
+        "pdf::Page::text_aligned method @include/rix/pdf/pdf.hpp:504",
+        "pdf::Page::paragraph method @include/rix/pdf/pdf.hpp:526",
+        "pdf::Page::heading method @include/rix/pdf/pdf.hpp:584",
+        "pdf::Page::line method @include/rix/pdf/pdf.hpp:595",
+        "pdf::Page::rect method @include/rix/pdf/pdf.hpp:609",
+        "pdf::Page::fill_rect method @include/rix/pdf/pdf.hpp:621",
+        "pdf::Page::fill_stroke_rect method @include/rix/pdf/pdf.hpp:631",
+        "pdf::Page::circle method @include/rix/pdf/pdf.hpp:645",
+        "pdf::Page::hrule method @include/rix/pdf/pdf.hpp:673",
+        "pdf::Page::image method @include/rix/pdf/pdf.hpp:683",
+        "pdf::Page::image_fit method @include/rix/pdf/pdf.hpp:695",
+        "pdf::Page::draw_table method @include/rix/pdf/pdf.hpp:709",
+        "pdf::Page::page_number method @include/rix/pdf/pdf.hpp:780",
+        "pdf::Page::stream method @include/rix/pdf/pdf.hpp:794",
+        "pdf::Page::fonts method @include/rix/pdf/pdf.hpp:795",
+        "pdf::Page::images method @include/rix/pdf/pdf.hpp:796",
+        "pdf::Page::image_count method @include/rix/pdf/pdf.hpp:797",
+        "pdf::Page::font_index method @include/rix/pdf/pdf.hpp:798"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-pagesize/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-pagesize/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-pagesize/index.md",
+      "source_sha256": "dcab5c7360410aab0b3b41d83999ad5d489755b35738479d77ef1c4aab607f9c",
+      "heading_anchors": [
+        "api-pdf-pagesize",
+        "pagesize",
+        "members",
+        "width",
+        "height",
+        "a4",
+        "a3",
+        "letter",
+        "legal",
+        "custom"
+      ],
+      "api_identity_keys": [
+        "pdf::PageSize struct @include/rix/pdf/pdf.hpp:111",
+        "pdf::PageSize::width field @include/rix/pdf/pdf.hpp:113",
+        "pdf::PageSize::height field @include/rix/pdf/pdf.hpp:114",
+        "pdf::PageSize::A4 method @include/rix/pdf/pdf.hpp:116",
+        "pdf::PageSize::A3 method @include/rix/pdf/pdf.hpp:117",
+        "pdf::PageSize::Letter method @include/rix/pdf/pdf.hpp:118",
+        "pdf::PageSize::Legal method @include/rix/pdf/pdf.hpp:119",
+        "pdf::PageSize::custom method @include/rix/pdf/pdf.hpp:120"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-tablecell/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-tablecell/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-tablecell/index.md",
+      "source_sha256": "43254440002496c110afef02e570a96dfec48e968d7c443c5ddec7bbc571ccaf",
+      "heading_anchors": [
+        "api-pdf-tablecell",
+        "tablecell",
+        "members",
+        "text",
+        "align",
+        "text-color",
+        "bg-color",
+        "has-bg",
+        "colspan"
+      ],
+      "api_identity_keys": [
+        "pdf::TableCell struct @include/rix/pdf/pdf.hpp:433",
+        "pdf::TableCell::text field @include/rix/pdf/pdf.hpp:435",
+        "pdf::TableCell::align field @include/rix/pdf/pdf.hpp:436",
+        "pdf::TableCell::text_color field @include/rix/pdf/pdf.hpp:437",
+        "pdf::TableCell::bg_color field @include/rix/pdf/pdf.hpp:438",
+        "pdf::TableCell::has_bg field @include/rix/pdf/pdf.hpp:439",
+        "pdf::TableCell::colspan field @include/rix/pdf/pdf.hpp:440"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-tablerow/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-tablerow/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-tablerow/index.md",
+      "source_sha256": "70ec90106f029104d8ce6716b44cfe1f9ccc6d7b3285e4652750ed5be940abb2",
+      "heading_anchors": [
+        "api-pdf-tablerow",
+        "tablerow",
+        "members",
+        "cells",
+        "is-header",
+        "header-bg",
+        "header-fg",
+        "height"
+      ],
+      "api_identity_keys": [
+        "pdf::TableRow struct @include/rix/pdf/pdf.hpp:443",
+        "pdf::TableRow::cells field @include/rix/pdf/pdf.hpp:445",
+        "pdf::TableRow::is_header field @include/rix/pdf/pdf.hpp:446",
+        "pdf::TableRow::header_bg field @include/rix/pdf/pdf.hpp:447",
+        "pdf::TableRow::header_fg field @include/rix/pdf/pdf.hpp:448",
+        "pdf::TableRow::height field @include/rix/pdf/pdf.hpp:449"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-tablestyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-tablestyle/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-tablestyle/index.md",
+      "source_sha256": "0a288f4fc6fb70912b912fbd03074dcdeb19c57a5ba5b41bf435cdee266f6cfe",
+      "heading_anchors": [
+        "api-pdf-tablestyle",
+        "tablestyle",
+        "members",
+        "font",
+        "font-size",
+        "header-font",
+        "header-size",
+        "row-height",
+        "cell-padding",
+        "border",
+        "stripe-color",
+        "stripe-rows"
+      ],
+      "api_identity_keys": [
+        "pdf::TableStyle struct @include/rix/pdf/pdf.hpp:452",
+        "pdf::TableStyle::font field @include/rix/pdf/pdf.hpp:454",
+        "pdf::TableStyle::font_size field @include/rix/pdf/pdf.hpp:455",
+        "pdf::TableStyle::header_font field @include/rix/pdf/pdf.hpp:456",
+        "pdf::TableStyle::header_size field @include/rix/pdf/pdf.hpp:457",
+        "pdf::TableStyle::row_height field @include/rix/pdf/pdf.hpp:458",
+        "pdf::TableStyle::cell_padding field @include/rix/pdf/pdf.hpp:459",
+        "pdf::TableStyle::border field @include/rix/pdf/pdf.hpp:460",
+        "pdf::TableStyle::stripe_color field @include/rix/pdf/pdf.hpp:461",
+        "pdf::TableStyle::stripe_rows field @include/rix/pdf/pdf.hpp:462"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdf-textstyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdf-textstyle/",
+      "source": "content/en/libraries/pdf/reference/types/pdf-textstyle/index.md",
+      "source_sha256": "95ffca53b90febdf345785d77e832ecbc0bd35d58dbc5b7f3635955a4d6dbc0a",
+      "heading_anchors": [
+        "api-pdf-textstyle",
+        "textstyle",
+        "members",
+        "font",
+        "size",
+        "color",
+        "line-height"
+      ],
+      "api_identity_keys": [
+        "pdf::TextStyle struct @include/rix/pdf/pdf.hpp:131",
+        "pdf::TextStyle::font field @include/rix/pdf/pdf.hpp:133",
+        "pdf::TextStyle::size field @include/rix/pdf/pdf.hpp:134",
+        "pdf::TextStyle::color field @include/rix/pdf/pdf.hpp:135",
+        "pdf::TextStyle::line_height field @include/rix/pdf/pdf.hpp:136"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdferror/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdferror/",
+      "source": "content/en/libraries/pdf/reference/types/pdferror/index.md",
+      "source_sha256": "4b1fd41bfd44e39e9dc8c9de71e9688ac399ca9dd248acc34a4bd77fe3611a80",
+      "heading_anchors": [
+        "api-rix-pdf-pdferror",
+        "pdferror",
+        "example",
+        "members",
+        "pdferror-2",
+        "pdferror-3",
+        "ok",
+        "has-error",
+        "code",
+        "message",
+        "is"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfError class @include/rix/pdf/core/Error.hpp:61",
+        "rix::pdf::PdfError::PdfError constructor @include/rix/pdf/core/Error.hpp:67",
+        "rix::pdf::PdfError::PdfError constructor @include/rix/pdf/core/Error.hpp:75",
+        "rix::pdf::PdfError::ok method @include/rix/pdf/core/Error.hpp:82",
+        "rix::pdf::PdfError::has_error method @include/rix/pdf/core/Error.hpp:89",
+        "rix::pdf::PdfError::code method @include/rix/pdf/core/Error.hpp:96",
+        "rix::pdf::PdfError::message method @include/rix/pdf/core/Error.hpp:103",
+        "rix::pdf::PdfError::is method @include/rix/pdf/core/Error.hpp:111"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdferrorcode/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdferrorcode/",
+      "source": "content/en/libraries/pdf/reference/types/pdferrorcode/index.md",
+      "source_sha256": "8a60cf76077a22dc0c87bd0621280d1ce093f4298a61259c90b9ecf156c04f04",
+      "heading_anchors": [
+        "api-rix-pdf-pdferrorcode",
+        "pdferrorcode",
+        "example",
+        "members",
+        "none",
+        "invalidinput",
+        "invalidstate",
+        "invalidpagesize",
+        "invalidmargins",
+        "invalidtext",
+        "invalidimage",
+        "invalidtable",
+        "unsupportedimageformat",
+        "fileopenfailed",
+        "filereadfailed",
+        "filewritefailed",
+        "serializationfailed",
+        "writererror",
+        "unknown"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfErrorCode enum @include/rix/pdf/core/Error.hpp:31",
+        "rix::pdf::PdfErrorCode::None enumerator @include/rix/pdf/core/Error.hpp:33",
+        "rix::pdf::PdfErrorCode::InvalidInput enumerator @include/rix/pdf/core/Error.hpp:35",
+        "rix::pdf::PdfErrorCode::InvalidState enumerator @include/rix/pdf/core/Error.hpp:36",
+        "rix::pdf::PdfErrorCode::InvalidPageSize enumerator @include/rix/pdf/core/Error.hpp:37",
+        "rix::pdf::PdfErrorCode::InvalidMargins enumerator @include/rix/pdf/core/Error.hpp:38",
+        "rix::pdf::PdfErrorCode::InvalidText enumerator @include/rix/pdf/core/Error.hpp:39",
+        "rix::pdf::PdfErrorCode::InvalidImage enumerator @include/rix/pdf/core/Error.hpp:40",
+        "rix::pdf::PdfErrorCode::InvalidTable enumerator @include/rix/pdf/core/Error.hpp:41",
+        "rix::pdf::PdfErrorCode::UnsupportedImageFormat enumerator @include/rix/pdf/core/Error.hpp:43",
+        "rix::pdf::PdfErrorCode::FileOpenFailed enumerator @include/rix/pdf/core/Error.hpp:44",
+        "rix::pdf::PdfErrorCode::FileReadFailed enumerator @include/rix/pdf/core/Error.hpp:45",
+        "rix::pdf::PdfErrorCode::FileWriteFailed enumerator @include/rix/pdf/core/Error.hpp:46",
+        "rix::pdf::PdfErrorCode::SerializationFailed enumerator @include/rix/pdf/core/Error.hpp:48",
+        "rix::pdf::PdfErrorCode::WriterError enumerator @include/rix/pdf/core/Error.hpp:49",
+        "rix::pdf::PdfErrorCode::Unknown enumerator @include/rix/pdf/core/Error.hpp:51"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdferrormodule/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdferrormodule/",
+      "source": "content/en/libraries/pdf/reference/types/pdferrormodule/index.md",
+      "source_sha256": "5f68fbc7ee4a4164a8a2d151797bed3a76da5f40c710b4f44f36dd73d34b1213",
+      "heading_anchors": [
+        "api-rix-pdf-pdferrormodule",
+        "pdferrormodule",
+        "example",
+        "members",
+        "none",
+        "make",
+        "to-string",
+        "to-string-2",
+        "ok",
+        "failed",
+        "is"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfErrorModule class @include/rix/pdf/PdfModule.hpp:36",
+        "rix::pdf::PdfErrorModule::none method @include/rix/pdf/PdfModule.hpp:44",
+        "rix::pdf::PdfErrorModule::make method @include/rix/pdf/PdfModule.hpp:53",
+        "rix::pdf::PdfErrorModule::to_string method @include/rix/pdf/PdfModule.hpp:63",
+        "rix::pdf::PdfErrorModule::to_string method @include/rix/pdf/PdfModule.hpp:72",
+        "rix::pdf::PdfErrorModule::ok method @include/rix/pdf/PdfModule.hpp:81",
+        "rix::pdf::PdfErrorModule::failed method @include/rix/pdf/PdfModule.hpp:89",
+        "rix::pdf::PdfErrorModule::is method @include/rix/pdf/PdfModule.hpp:98"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdfimagemodule/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdfimagemodule/",
+      "source": "content/en/libraries/pdf/reference/types/pdfimagemodule/index.md",
+      "source_sha256": "925893070226eede91ab9c474d0b73c5ecf957a263d8f1812c47a39d3c956977",
+      "heading_anchors": [
+        "api-rix-pdf-pdfimagemodule",
+        "pdfimagemodule",
+        "example",
+        "members",
+        "load-jpeg",
+        "from-jpeg-bytes"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfImageModule class @include/rix/pdf/PdfModule.hpp:106",
+        "rix::pdf::PdfImageModule::load_jpeg method @include/rix/pdf/PdfModule.hpp:115",
+        "rix::pdf::PdfImageModule::from_jpeg_bytes method @include/rix/pdf/PdfModule.hpp:124"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdfmodule/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdfmodule/",
+      "source": "content/en/libraries/pdf/reference/types/pdfmodule/index.md",
+      "source_sha256": "b140f8c812fdaab26c1d8b3e64fe8ea2def536592493aac99a5d30c942f0178b",
+      "heading_anchors": [
+        "api-rix-pdf-pdfmodule",
+        "pdfmodule",
+        "example",
+        "members",
+        "error",
+        "image",
+        "writer",
+        "document",
+        "document-2",
+        "write",
+        "save",
+        "make-text",
+        "version",
+        "version-major",
+        "version-minor",
+        "version-patch",
+        "version-number"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfModule class @include/rix/pdf/PdfModule.hpp:169",
+        "rix::pdf::PdfModule::error field @include/rix/pdf/PdfModule.hpp:175",
+        "rix::pdf::PdfModule::image field @include/rix/pdf/PdfModule.hpp:180",
+        "rix::pdf::PdfModule::writer field @include/rix/pdf/PdfModule.hpp:185",
+        "rix::pdf::PdfModule::document method @include/rix/pdf/PdfModule.hpp:192",
+        "rix::pdf::PdfModule::document method @include/rix/pdf/PdfModule.hpp:201",
+        "rix::pdf::PdfModule::write method @include/rix/pdf/PdfModule.hpp:211",
+        "rix::pdf::PdfModule::save method @include/rix/pdf/PdfModule.hpp:221",
+        "rix::pdf::PdfModule::make_text method @include/rix/pdf/PdfModule.hpp:233",
+        "rix::pdf::PdfModule::version method @include/rix/pdf/PdfModule.hpp:243",
+        "rix::pdf::PdfModule::version_major method @include/rix/pdf/PdfModule.hpp:250",
+        "rix::pdf::PdfModule::version_minor method @include/rix/pdf/PdfModule.hpp:257",
+        "rix::pdf::PdfModule::version_patch method @include/rix/pdf/PdfModule.hpp:264",
+        "rix::pdf::PdfModule::version_number method @include/rix/pdf/PdfModule.hpp:271"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdfresult/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdfresult/",
+      "source": "content/en/libraries/pdf/reference/types/pdfresult/index.md",
+      "source_sha256": "3766ff7ae90cd639c1666bdd7e20cd647fd5356830ceb559d411f1d89bb73e2c",
+      "heading_anchors": [
+        "api-rix-pdf-pdfresult",
+        "pdfresult",
+        "example",
+        "members",
+        "value-type",
+        "error-type",
+        "success",
+        "failure",
+        "ok",
+        "failed",
+        "operator-bool",
+        "value",
+        "value-2",
+        "move-value",
+        "error"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfResult class_template @include/rix/pdf/core/Result.hpp:47",
+        "rix::pdf::PdfResult::value_type alias @include/rix/pdf/core/Result.hpp:53",
+        "rix::pdf::PdfResult::error_type alias @include/rix/pdf/core/Result.hpp:58",
+        "rix::pdf::PdfResult::success method @include/rix/pdf/core/Result.hpp:66",
+        "rix::pdf::PdfResult::failure method @include/rix/pdf/core/Result.hpp:79",
+        "rix::pdf::PdfResult::ok method @include/rix/pdf/core/Result.hpp:91",
+        "rix::pdf::PdfResult::failed method @include/rix/pdf/core/Result.hpp:101",
+        "rix::pdf::PdfResult::operator bool conversion @include/rix/pdf/core/Result.hpp:111",
+        "rix::pdf::PdfResult::value method @include/rix/pdf/core/Result.hpp:123",
+        "rix::pdf::PdfResult::value method @include/rix/pdf/core/Result.hpp:135",
+        "rix::pdf::PdfResult::move_value method @include/rix/pdf/core/Result.hpp:147",
+        "rix::pdf::PdfResult::error method @include/rix/pdf/core/Result.hpp:159"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdfstatus/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdfstatus/",
+      "source": "content/en/libraries/pdf/reference/types/pdfstatus/index.md",
+      "source_sha256": "9cf7f86b8ede865d92215984f8e417c7488915253d19330b7e69d87b98491f56",
+      "heading_anchors": [
+        "api-rix-pdf-pdfstatus",
+        "pdfstatus",
+        "example",
+        "members",
+        "success",
+        "failure",
+        "ok",
+        "failed",
+        "operator-bool",
+        "error"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfStatus class @include/rix/pdf/core/Result.hpp:180",
+        "rix::pdf::PdfStatus::success method @include/rix/pdf/core/Result.hpp:188",
+        "rix::pdf::PdfStatus::failure method @include/rix/pdf/core/Result.hpp:199",
+        "rix::pdf::PdfStatus::ok method @include/rix/pdf/core/Result.hpp:211",
+        "rix::pdf::PdfStatus::failed method @include/rix/pdf/core/Result.hpp:221",
+        "rix::pdf::PdfStatus::operator bool conversion @include/rix/pdf/core/Result.hpp:231",
+        "rix::pdf::PdfStatus::error method @include/rix/pdf/core/Result.hpp:241"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/pdfwritermodule/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/pdfwritermodule/",
+      "source": "content/en/libraries/pdf/reference/types/pdfwritermodule/index.md",
+      "source_sha256": "4e8520066430105401d1956e7df769326a2857615bd80a56f42eac5551cbb5cb",
+      "heading_anchors": [
+        "api-rix-pdf-pdfwritermodule",
+        "pdfwritermodule",
+        "example",
+        "members",
+        "write",
+        "save",
+        "create"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::PdfWriterModule class @include/rix/pdf/PdfModule.hpp:131",
+        "rix::pdf::PdfWriterModule::write method @include/rix/pdf/PdfModule.hpp:140",
+        "rix::pdf::PdfWriterModule::save method @include/rix/pdf/PdfModule.hpp:150",
+        "rix::pdf::PdfWriterModule::create method @include/rix/pdf/PdfModule.hpp:159"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/point/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/point/",
+      "source": "content/en/libraries/pdf/reference/types/point/index.md",
+      "source_sha256": "4568bcf3f6fc1fec2086f22aa2f3aa6276650d8f570a9267cb16055c57ce24d7",
+      "heading_anchors": [
+        "api-rix-pdf-point",
+        "point",
+        "example"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Point alias @include/rix/pdf/core/Units.hpp:28"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/table/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/table/",
+      "source": "content/en/libraries/pdf/reference/types/table/index.md",
+      "source_sha256": "620148db5a0c631bc181abcfd863f1b2328b8a8f9d24b3ea464335c68dfca789",
+      "heading_anchors": [
+        "api-rix-pdf-table",
+        "table",
+        "example",
+        "members",
+        "table-2",
+        "column-widths",
+        "set-column-widths",
+        "rows",
+        "rows-2",
+        "add-row",
+        "add-row-2",
+        "add-header",
+        "style",
+        "style-2",
+        "set-style",
+        "empty",
+        "row-count",
+        "column-count"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::Table class @include/rix/pdf/document/Table.hpp:337",
+        "rix::pdf::Table::Table constructor @include/rix/pdf/document/Table.hpp:343",
+        "rix::pdf::Table::column_widths method @include/rix/pdf/document/Table.hpp:350",
+        "rix::pdf::Table::set_column_widths method @include/rix/pdf/document/Table.hpp:360",
+        "rix::pdf::Table::rows method @include/rix/pdf/document/Table.hpp:367",
+        "rix::pdf::Table::rows method @include/rix/pdf/document/Table.hpp:374",
+        "rix::pdf::Table::add_row method @include/rix/pdf/document/Table.hpp:382",
+        "rix::pdf::Table::add_row method @include/rix/pdf/document/Table.hpp:390",
+        "rix::pdf::Table::add_header method @include/rix/pdf/document/Table.hpp:398",
+        "rix::pdf::Table::style method @include/rix/pdf/document/Table.hpp:405",
+        "rix::pdf::Table::style method @include/rix/pdf/document/Table.hpp:412",
+        "rix::pdf::Table::set_style method @include/rix/pdf/document/Table.hpp:420",
+        "rix::pdf::Table::empty method @include/rix/pdf/document/Table.hpp:427",
+        "rix::pdf::Table::row_count method @include/rix/pdf/document/Table.hpp:434",
+        "rix::pdf::Table::column_count method @include/rix/pdf/document/Table.hpp:441"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/tablecell/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/tablecell/",
+      "source": "content/en/libraries/pdf/reference/types/tablecell/index.md",
+      "source_sha256": "e2976c344bd9d582e0179bd20665f1e453ce12c1cfbfbdebeb52d9c93a193609",
+      "heading_anchors": [
+        "api-rix-pdf-tablecell",
+        "tablecell",
+        "example",
+        "members",
+        "tablecell-2",
+        "tablecell-3",
+        "tablecell-4",
+        "text",
+        "set-text",
+        "align",
+        "set-align",
+        "text-color",
+        "set-text-color",
+        "has-background",
+        "background-color",
+        "set-background-color",
+        "clear-background-color",
+        "colspan",
+        "set-colspan"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::TableCell class @include/rix/pdf/document/Table.hpp:38",
+        "rix::pdf::TableCell::TableCell constructor @include/rix/pdf/document/Table.hpp:44",
+        "rix::pdf::TableCell::TableCell constructor @include/rix/pdf/document/Table.hpp:51",
+        "rix::pdf::TableCell::TableCell constructor @include/rix/pdf/document/Table.hpp:59",
+        "rix::pdf::TableCell::text method @include/rix/pdf/document/Table.hpp:66",
+        "rix::pdf::TableCell::set_text method @include/rix/pdf/document/Table.hpp:74",
+        "rix::pdf::TableCell::align method @include/rix/pdf/document/Table.hpp:81",
+        "rix::pdf::TableCell::set_align method @include/rix/pdf/document/Table.hpp:89",
+        "rix::pdf::TableCell::text_color method @include/rix/pdf/document/Table.hpp:96",
+        "rix::pdf::TableCell::set_text_color method @include/rix/pdf/document/Table.hpp:104",
+        "rix::pdf::TableCell::has_background method @include/rix/pdf/document/Table.hpp:111",
+        "rix::pdf::TableCell::background_color method @include/rix/pdf/document/Table.hpp:118",
+        "rix::pdf::TableCell::set_background_color method @include/rix/pdf/document/Table.hpp:126",
+        "rix::pdf::TableCell::clear_background_color method @include/rix/pdf/document/Table.hpp:133",
+        "rix::pdf::TableCell::colspan method @include/rix/pdf/document/Table.hpp:140",
+        "rix::pdf::TableCell::set_colspan method @include/rix/pdf/document/Table.hpp:150"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/tablerow/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/tablerow/",
+      "source": "content/en/libraries/pdf/reference/types/tablerow/index.md",
+      "source_sha256": "487e2e3bb3ceb9924f8b6cebf3f73a46b6ed76e2ef0892f0337c107bd6cc9545",
+      "heading_anchors": [
+        "api-rix-pdf-tablerow",
+        "tablerow",
+        "example",
+        "members",
+        "tablerow-2",
+        "tablerow-3",
+        "cells",
+        "cells-2",
+        "add-cell",
+        "add-cell-2",
+        "header",
+        "set-header",
+        "height",
+        "set-height",
+        "header-background",
+        "set-header-background",
+        "header-foreground",
+        "set-header-foreground"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::TableRow class @include/rix/pdf/document/Table.hpp:164",
+        "rix::pdf::TableRow::TableRow constructor @include/rix/pdf/document/Table.hpp:170",
+        "rix::pdf::TableRow::TableRow constructor @include/rix/pdf/document/Table.hpp:177",
+        "rix::pdf::TableRow::cells method @include/rix/pdf/document/Table.hpp:184",
+        "rix::pdf::TableRow::cells method @include/rix/pdf/document/Table.hpp:191",
+        "rix::pdf::TableRow::add_cell method @include/rix/pdf/document/Table.hpp:199",
+        "rix::pdf::TableRow::add_cell method @include/rix/pdf/document/Table.hpp:207",
+        "rix::pdf::TableRow::header method @include/rix/pdf/document/Table.hpp:214",
+        "rix::pdf::TableRow::set_header method @include/rix/pdf/document/Table.hpp:222",
+        "rix::pdf::TableRow::height method @include/rix/pdf/document/Table.hpp:231",
+        "rix::pdf::TableRow::set_height method @include/rix/pdf/document/Table.hpp:241",
+        "rix::pdf::TableRow::header_background method @include/rix/pdf/document/Table.hpp:248",
+        "rix::pdf::TableRow::set_header_background method @include/rix/pdf/document/Table.hpp:256",
+        "rix::pdf::TableRow::header_foreground method @include/rix/pdf/document/Table.hpp:263",
+        "rix::pdf::TableRow::set_header_foreground method @include/rix/pdf/document/Table.hpp:271"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/tablestyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/tablestyle/",
+      "source": "content/en/libraries/pdf/reference/types/tablestyle/index.md",
+      "source_sha256": "3561d0954e2d7abe1185f96c6b1529d163932f7fb344e7d6bb7f108a47852a78",
+      "heading_anchors": [
+        "api-rix-pdf-tablestyle",
+        "tablestyle",
+        "example",
+        "members",
+        "tablestyle-2",
+        "font",
+        "set-font",
+        "font-size",
+        "set-font-size",
+        "header-font",
+        "set-header-font",
+        "header-size",
+        "set-header-size",
+        "row-height",
+        "set-row-height",
+        "cell-padding",
+        "set-cell-padding",
+        "border",
+        "set-border",
+        "stripe-color",
+        "set-stripe-color",
+        "stripe-rows",
+        "set-stripe-rows"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::TableStyle class @include/rix/pdf/document/Table.hpp:284",
+        "rix::pdf::TableStyle::TableStyle constructor @include/rix/pdf/document/Table.hpp:290",
+        "rix::pdf::TableStyle::font method @include/rix/pdf/document/Table.hpp:292",
+        "rix::pdf::TableStyle::set_font method @include/rix/pdf/document/Table.hpp:293",
+        "rix::pdf::TableStyle::font_size method @include/rix/pdf/document/Table.hpp:295",
+        "rix::pdf::TableStyle::set_font_size method @include/rix/pdf/document/Table.hpp:296",
+        "rix::pdf::TableStyle::header_font method @include/rix/pdf/document/Table.hpp:298",
+        "rix::pdf::TableStyle::set_header_font method @include/rix/pdf/document/Table.hpp:299",
+        "rix::pdf::TableStyle::header_size method @include/rix/pdf/document/Table.hpp:301",
+        "rix::pdf::TableStyle::set_header_size method @include/rix/pdf/document/Table.hpp:302",
+        "rix::pdf::TableStyle::row_height method @include/rix/pdf/document/Table.hpp:304",
+        "rix::pdf::TableStyle::set_row_height method @include/rix/pdf/document/Table.hpp:305",
+        "rix::pdf::TableStyle::cell_padding method @include/rix/pdf/document/Table.hpp:307",
+        "rix::pdf::TableStyle::set_cell_padding method @include/rix/pdf/document/Table.hpp:308",
+        "rix::pdf::TableStyle::border method @include/rix/pdf/document/Table.hpp:310",
+        "rix::pdf::TableStyle::set_border method @include/rix/pdf/document/Table.hpp:311",
+        "rix::pdf::TableStyle::stripe_color method @include/rix/pdf/document/Table.hpp:313",
+        "rix::pdf::TableStyle::set_stripe_color method @include/rix/pdf/document/Table.hpp:314",
+        "rix::pdf::TableStyle::stripe_rows method @include/rix/pdf/document/Table.hpp:316",
+        "rix::pdf::TableStyle::set_stripe_rows method @include/rix/pdf/document/Table.hpp:317"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/textstyle/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/textstyle/",
+      "source": "content/en/libraries/pdf/reference/types/textstyle/index.md",
+      "source_sha256": "ded02f3d922907076d4c016ddea0e9d33d824ab437e85c34408a53c61d5a620a",
+      "heading_anchors": [
+        "api-rix-pdf-textstyle",
+        "textstyle",
+        "example",
+        "members",
+        "textstyle-2",
+        "textstyle-3",
+        "font",
+        "set-font",
+        "size",
+        "set-size",
+        "color",
+        "set-color",
+        "line-height",
+        "set-line-height",
+        "line-advance",
+        "with-font",
+        "with-size",
+        "with-color",
+        "with-line-height",
+        "normal",
+        "heading",
+        "small",
+        "equals"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::TextStyle class @include/rix/pdf/document/TextStyle.hpp:32",
+        "rix::pdf::TextStyle::TextStyle constructor @include/rix/pdf/document/TextStyle.hpp:41",
+        "rix::pdf::TextStyle::TextStyle constructor @include/rix/pdf/document/TextStyle.hpp:53",
+        "rix::pdf::TextStyle::font method @include/rix/pdf/document/TextStyle.hpp:70",
+        "rix::pdf::TextStyle::set_font method @include/rix/pdf/document/TextStyle.hpp:80",
+        "rix::pdf::TextStyle::size method @include/rix/pdf/document/TextStyle.hpp:90",
+        "rix::pdf::TextStyle::set_size method @include/rix/pdf/document/TextStyle.hpp:102",
+        "rix::pdf::TextStyle::color method @include/rix/pdf/document/TextStyle.hpp:112",
+        "rix::pdf::TextStyle::set_color method @include/rix/pdf/document/TextStyle.hpp:122",
+        "rix::pdf::TextStyle::line_height method @include/rix/pdf/document/TextStyle.hpp:132",
+        "rix::pdf::TextStyle::set_line_height method @include/rix/pdf/document/TextStyle.hpp:144",
+        "rix::pdf::TextStyle::line_advance method @include/rix/pdf/document/TextStyle.hpp:154",
+        "rix::pdf::TextStyle::with_font method @include/rix/pdf/document/TextStyle.hpp:165",
+        "rix::pdf::TextStyle::with_size method @include/rix/pdf/document/TextStyle.hpp:178",
+        "rix::pdf::TextStyle::with_color method @include/rix/pdf/document/TextStyle.hpp:191",
+        "rix::pdf::TextStyle::with_line_height method @include/rix/pdf/document/TextStyle.hpp:204",
+        "rix::pdf::TextStyle::normal method @include/rix/pdf/document/TextStyle.hpp:216",
+        "rix::pdf::TextStyle::heading method @include/rix/pdf/document/TextStyle.hpp:226",
+        "rix::pdf::TextStyle::small method @include/rix/pdf/document/TextStyle.hpp:240",
+        "rix::pdf::TextStyle::equals method @include/rix/pdf/document/TextStyle.hpp:255"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/writer-fontregistry/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/writer-fontregistry/",
+      "source": "content/en/libraries/pdf/reference/types/writer-fontregistry/index.md",
+      "source_sha256": "fceb1d0867d3938863c864dfeb45a1a57934ac958e412210ec8102b5b7de7742",
+      "heading_anchors": [
+        "api-rix-pdf-writer-fontregistry",
+        "fontregistry",
+        "members",
+        "fontregistry-2",
+        "add",
+        "add-all",
+        "contains",
+        "size",
+        "empty",
+        "assign-object-ids",
+        "object-id",
+        "page-font-index",
+        "fonts"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::FontRegistry class @include/rix/pdf/writer/FontRegistry.hpp:34",
+        "rix::pdf::writer::FontRegistry::FontRegistry constructor @include/rix/pdf/writer/FontRegistry.hpp:40",
+        "rix::pdf::writer::FontRegistry::add method @include/rix/pdf/writer/FontRegistry.hpp:47",
+        "rix::pdf::writer::FontRegistry::add_all method @include/rix/pdf/writer/FontRegistry.hpp:54",
+        "rix::pdf::writer::FontRegistry::contains method @include/rix/pdf/writer/FontRegistry.hpp:62",
+        "rix::pdf::writer::FontRegistry::size method @include/rix/pdf/writer/FontRegistry.hpp:69",
+        "rix::pdf::writer::FontRegistry::empty method @include/rix/pdf/writer/FontRegistry.hpp:76",
+        "rix::pdf::writer::FontRegistry::assign_object_ids method @include/rix/pdf/writer/FontRegistry.hpp:86",
+        "rix::pdf::writer::FontRegistry::object_id method @include/rix/pdf/writer/FontRegistry.hpp:94",
+        "rix::pdf::writer::FontRegistry::page_font_index method @include/rix/pdf/writer/FontRegistry.hpp:105",
+        "rix::pdf::writer::FontRegistry::fonts method @include/rix/pdf/writer/FontRegistry.hpp:114"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/writer-imageregistry/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/writer-imageregistry/",
+      "source": "content/en/libraries/pdf/reference/types/writer-imageregistry/index.md",
+      "source_sha256": "5fe976117fd4cc4df6ba0f5a4d059724167d89e53d2cccc834a109aea7dd7d6b",
+      "heading_anchors": [
+        "api-rix-pdf-writer-imageregistry",
+        "imageregistry",
+        "members",
+        "imageregistry-2",
+        "add",
+        "add-all",
+        "contains",
+        "size",
+        "empty",
+        "assign-object-ids",
+        "object-id",
+        "page-image-index",
+        "images"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::ImageRegistry class @include/rix/pdf/writer/ImageRegistry.hpp:34",
+        "rix::pdf::writer::ImageRegistry::ImageRegistry constructor @include/rix/pdf/writer/ImageRegistry.hpp:40",
+        "rix::pdf::writer::ImageRegistry::add method @include/rix/pdf/writer/ImageRegistry.hpp:49",
+        "rix::pdf::writer::ImageRegistry::add_all method @include/rix/pdf/writer/ImageRegistry.hpp:56",
+        "rix::pdf::writer::ImageRegistry::contains method @include/rix/pdf/writer/ImageRegistry.hpp:64",
+        "rix::pdf::writer::ImageRegistry::size method @include/rix/pdf/writer/ImageRegistry.hpp:71",
+        "rix::pdf::writer::ImageRegistry::empty method @include/rix/pdf/writer/ImageRegistry.hpp:78",
+        "rix::pdf::writer::ImageRegistry::assign_object_ids method @include/rix/pdf/writer/ImageRegistry.hpp:88",
+        "rix::pdf::writer::ImageRegistry::object_id method @include/rix/pdf/writer/ImageRegistry.hpp:96",
+        "rix::pdf::writer::ImageRegistry::page_image_index method @include/rix/pdf/writer/ImageRegistry.hpp:107",
+        "rix::pdf::writer::ImageRegistry::images method @include/rix/pdf/writer/ImageRegistry.hpp:116"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/writer-objectwriter/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/writer-objectwriter/",
+      "source": "content/en/libraries/pdf/reference/types/writer-objectwriter/index.md",
+      "source_sha256": "d546f6e8d8356488e460fe8ea643a2b5260f9feb312cc86ff923d6b2e46223e1",
+      "heading_anchors": [
+        "api-rix-pdf-writer-objectwriter",
+        "objectwriter",
+        "members",
+        "objectwriter-2",
+        "write-header",
+        "write-catalog",
+        "write-pages",
+        "write-page",
+        "write-content-stream",
+        "write-font",
+        "write-image",
+        "write-info"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::ObjectWriter class @include/rix/pdf/writer/ObjectWriter.hpp:38",
+        "rix::pdf::writer::ObjectWriter::ObjectWriter constructor @include/rix/pdf/writer/ObjectWriter.hpp:47",
+        "rix::pdf::writer::ObjectWriter::write_header method @include/rix/pdf/writer/ObjectWriter.hpp:54",
+        "rix::pdf::writer::ObjectWriter::write_catalog method @include/rix/pdf/writer/ObjectWriter.hpp:62",
+        "rix::pdf::writer::ObjectWriter::write_pages method @include/rix/pdf/writer/ObjectWriter.hpp:73",
+        "rix::pdf::writer::ObjectWriter::write_page method @include/rix/pdf/writer/ObjectWriter.hpp:88",
+        "rix::pdf::writer::ObjectWriter::write_content_stream method @include/rix/pdf/writer/ObjectWriter.hpp:102",
+        "rix::pdf::writer::ObjectWriter::write_font method @include/rix/pdf/writer/ObjectWriter.hpp:112",
+        "rix::pdf::writer::ObjectWriter::write_image method @include/rix/pdf/writer/ObjectWriter.hpp:122",
+        "rix::pdf::writer::ObjectWriter::write_info method @include/rix/pdf/writer/ObjectWriter.hpp:132"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/writer-pdfwriter/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/writer-pdfwriter/",
+      "source": "content/en/libraries/pdf/reference/types/writer-pdfwriter/index.md",
+      "source_sha256": "27eed0b695631ad7ee6cce8404eca7d597ec51e88b5c6625385e724fce32bf9e",
+      "heading_anchors": [
+        "api-rix-pdf-writer-pdfwriter",
+        "pdfwriter",
+        "members",
+        "pdfwriter-2",
+        "write",
+        "save"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::PdfWriter class @include/rix/pdf/writer/PdfWriter.hpp:35",
+        "rix::pdf::writer::PdfWriter::PdfWriter constructor @include/rix/pdf/writer/PdfWriter.hpp:41",
+        "rix::pdf::writer::PdfWriter::write method @include/rix/pdf/writer/PdfWriter.hpp:52",
+        "rix::pdf::writer::PdfWriter::save method @include/rix/pdf/writer/PdfWriter.hpp:62"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/writer-wrappedline/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/writer-wrappedline/",
+      "source": "content/en/libraries/pdf/reference/types/writer-wrappedline/index.md",
+      "source_sha256": "39001c21f324d50761df61168564135b7f0159526d1f97d336831eeb6b23bb49",
+      "heading_anchors": [
+        "api-rix-pdf-writer-wrappedline",
+        "wrappedline",
+        "members",
+        "text",
+        "last-line"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::WrappedLine struct @include/rix/pdf/writer/FontMetrics.hpp:35",
+        "rix::pdf::writer::WrappedLine::text field @include/rix/pdf/writer/FontMetrics.hpp:37",
+        "rix::pdf::writer::WrappedLine::last_line field @include/rix/pdf/writer/FontMetrics.hpp:38"
+      ],
+      "translation_status": "pending"
+    },
+    {
+      "library": "pdf",
+      "en_route": "/libraries/pdf/reference/types/writer-xreftable/",
+      "future_fr_route": "/fr/libraries/pdf/reference/types/writer-xreftable/",
+      "source": "content/en/libraries/pdf/reference/types/writer-xreftable/index.md",
+      "source_sha256": "1e0c4827ee5a620515e238bc9ccfad8e6f4537b1fb9a3ca147156ff57d88523c",
+      "heading_anchors": [
+        "api-rix-pdf-writer-xreftable",
+        "xreftable",
+        "members",
+        "xreftable-2",
+        "write"
+      ],
+      "api_identity_keys": [
+        "rix::pdf::writer::XrefTable class @include/rix/pdf/writer/XrefTable.hpp:32",
+        "rix::pdf::writer::XrefTable::XrefTable constructor @include/rix/pdf/writer/XrefTable.hpp:40",
+        "rix::pdf::writer::XrefTable::write method @include/rix/pdf/writer/XrefTable.hpp:49"
+      ],
+      "translation_status": "pending"
+    }
+  ]
+}

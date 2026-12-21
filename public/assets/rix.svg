@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Rix.cpp — emblem</title>
+  <rect width="1024" height="1024" fill="#0b110e"/>
+  <g transform="translate(98.15 135.35) scale(4.65)">
+    <path d="M25 18H59V117L25 144Z" fill="#6CE0A3"/>
+    <path d="M66 18H101L135 52L101 86H66V62H91L103 50L91 38H66Z" fill="#32C781"/>
+    <path d="M67 93H102L153 144H110Z" fill="#19945E"/>
+  </g>
+</svg>

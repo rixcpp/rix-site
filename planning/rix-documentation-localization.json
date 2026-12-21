@@ -1,0 +1,585 @@
+{
+  "framework_package": "rixcpp/rix",
+  "version": "0.1.0",
+  "source_language": "en",
+  "pages": [
+    {
+      "route": "/docs/",
+      "section": "Start",
+      "title": "Overview",
+      "source": "content/en/docs.md",
+      "version": "0.1.0",
+      "source_sha256": "1a396fb92b8a58b729b64ea90a7c7eae02e5965250a410fe039f42f00c47caf0",
+      "fr_route": "/fr/docs/",
+      "fr_status": "not translated",
+      "technical_source": "Published package manifest; Vix CLI and isolated consumer",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/getting-started/installation/",
+      "section": "Start",
+      "title": "Installation",
+      "source": "content/en/docs/getting-started/installation.md",
+      "version": "0.1.0",
+      "source_sha256": "5564b22d9ea696b1da1b777fda8c3dab1dc448250c76d6a7b168cf10ffee10b3",
+      "fr_route": "/fr/docs/getting-started/installation/",
+      "fr_status": "not translated",
+      "technical_source": "Published package manifest; Vix CLI and isolated consumer",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/first-application/",
+      "section": "Start",
+      "title": "First application",
+      "source": "content/en/first-application.md",
+      "version": "0.1.0",
+      "source_sha256": "54706ced976b49d7e6253d2f7f3106a49eedacab7e29d7175fd6db6a7623a02f",
+      "fr_route": "/fr/docs/first-application/",
+      "fr_status": "not translated",
+      "technical_source": "Published package manifest; Vix CLI and isolated consumer",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/getting-started/project-structure/",
+      "section": "Start",
+      "title": "Project structure",
+      "source": "content/en/docs/getting-started/project-structure.md",
+      "version": "0.1.0",
+      "source_sha256": "92aa34b4bced9cfe7347dab83484d53662040b5d5ca531941760c01ce88a9b74",
+      "fr_route": "/fr/docs/getting-started/project-structure/",
+      "fr_status": "not translated",
+      "technical_source": "Published package manifest; Vix CLI and isolated consumer",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/application/",
+      "section": "Framework",
+      "title": "Application",
+      "source": "content/en/docs/framework/application.md",
+      "version": "0.1.0",
+      "source_sha256": "0c0be6e6ee8d9781273c79dd41d0d0cb9718cd57d9cb03aaa3751e1314aedee1",
+      "fr_route": "/fr/docs/framework/application/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/routing/",
+      "section": "Framework",
+      "title": "Routing",
+      "source": "content/en/docs/framework/routing.md",
+      "version": "0.1.0",
+      "source_sha256": "aadc8c28d06f0155bf1ae964325e95b0578352a7125b4f2d70a1010f00e2584f",
+      "fr_route": "/fr/docs/framework/routing/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/request/",
+      "section": "Framework",
+      "title": "Request",
+      "source": "content/en/docs/framework/request.md",
+      "version": "0.1.0",
+      "source_sha256": "719d3886888a985b07877df2544a35c5037542cb8e58e9e4766c6077f284f645",
+      "fr_route": "/fr/docs/framework/request/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/request-body/",
+      "section": "Framework",
+      "title": "Request body",
+      "source": "content/en/docs/framework/request-body.md",
+      "version": "0.1.0",
+      "source_sha256": "55a76a92350a04efe56a95a5f66be63a956172707b58cbc091418cddabf19d84",
+      "fr_route": "/fr/docs/framework/request-body/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/response/",
+      "section": "Framework",
+      "title": "Response",
+      "source": "content/en/docs/framework/response.md",
+      "version": "0.1.0",
+      "source_sha256": "011557db911179e0f45ad688d6b6cc11bf99c423881b7b208f5a45a35db298cf",
+      "fr_route": "/fr/docs/framework/response/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/json/",
+      "section": "Framework",
+      "title": "JSON",
+      "source": "content/en/docs/framework/json.md",
+      "version": "0.1.0",
+      "source_sha256": "bc7d55a77fedfead3d6ca916b03dcfe14d0c4fc559fbc9c1cd7c071a64d0f954",
+      "fr_route": "/fr/docs/framework/json/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/middleware/",
+      "section": "Framework",
+      "title": "Middleware",
+      "source": "content/en/docs/framework/middleware.md",
+      "version": "0.1.0",
+      "source_sha256": "62b3f1c41c8810a7d3a2710e6fc3632b22bf5da80458be6dacfd7992972052aa",
+      "fr_route": "/fr/docs/framework/middleware/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/validation/",
+      "section": "Framework",
+      "title": "Validation",
+      "source": "content/en/docs/framework/validation.md",
+      "version": "0.1.0",
+      "source_sha256": "910fcb0d7ca6c8c79c3f58f98970f9e557984f9bccd813e54cac11e82ca0b0df",
+      "fr_route": "/fr/docs/framework/validation/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/streaming/",
+      "section": "Framework",
+      "title": "Streaming",
+      "source": "content/en/docs/framework/streaming.md",
+      "version": "0.1.0",
+      "source_sha256": "c792af3add05304099b0d911fe2a6df5b3220669df449cc120ba933db7b09509",
+      "fr_route": "/fr/docs/framework/streaming/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/file-responses/",
+      "section": "Framework",
+      "title": "File responses",
+      "source": "content/en/docs/framework/file-responses.md",
+      "version": "0.1.0",
+      "source_sha256": "5f8278481bfd88d3fd85dcecf5e1ec0a35957a5735bafade593caaa60cc1173e",
+      "fr_route": "/fr/docs/framework/file-responses/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/error-handling/",
+      "section": "Framework",
+      "title": "Error handling",
+      "source": "content/en/docs/framework/error-handling.md",
+      "version": "0.1.0",
+      "source_sha256": "bf1d4518b1e74a0801f0426adb6ff1b02b8fcf2b7b4c712487dd10aba94ea283",
+      "fr_route": "/fr/docs/framework/error-handling/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/framework/server-lifecycle/",
+      "section": "Framework",
+      "title": "Server lifecycle",
+      "source": "content/en/docs/framework/server-lifecycle.md",
+      "version": "0.1.0",
+      "source_sha256": "77a0d0af490103a37b72314bd2dcee0308ae9094d0da7b70a50ebaa9da1a637c",
+      "fr_route": "/fr/docs/framework/server-lifecycle/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin public headers; App.cpp; AppTransfer.cpp",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/architecture/overview/",
+      "section": "Architecture",
+      "title": "Overview",
+      "source": "content/en/docs/architecture/overview.md",
+      "version": "0.1.0",
+      "source_sha256": "bc3f0891215712fe4472171668d801b27650107a764fa58db8876641b7ac9e24",
+      "fr_route": "/fr/docs/architecture/overview/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin server and transfer implementation; Vix boundaries",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/architecture/execution-model/",
+      "section": "Architecture",
+      "title": "Execution model",
+      "source": "content/en/docs/architecture/execution-model.md",
+      "version": "0.1.0",
+      "source_sha256": "43bc572c7c666112ca69a6b48ed34384186635c199bdf6b6bb0cd5f06f107e55",
+      "fr_route": "/fr/docs/architecture/execution-model/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin server and transfer implementation; Vix boundaries",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/architecture/concurrency/",
+      "section": "Architecture",
+      "title": "Concurrency",
+      "source": "content/en/docs/architecture/concurrency.md",
+      "version": "0.1.0",
+      "source_sha256": "b1a9811b806cddf311d6e3b0a8f3c24d7086304eef129a9eef260fb3c51e0b32",
+      "fr_route": "/fr/docs/architecture/concurrency/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin server and transfer implementation; Vix boundaries",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/architecture/connection-lifecycle/",
+      "section": "Architecture",
+      "title": "Connection lifecycle",
+      "source": "content/en/docs/architecture/connection-lifecycle.md",
+      "version": "0.1.0",
+      "source_sha256": "d7201dabd10a78c9531863b12c941757ced3a44ef3560773ff7c5b9ff2892902",
+      "fr_route": "/fr/docs/architecture/connection-lifecycle/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin server and transfer implementation; Vix boundaries",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/architecture/request-lifecycle/",
+      "section": "Architecture",
+      "title": "Request lifecycle",
+      "source": "content/en/docs/architecture/request-lifecycle.md",
+      "version": "0.1.0",
+      "source_sha256": "f685096b950cff01ea015b615ed55086eb093f217a069e94926ee35d53dfc5de",
+      "fr_route": "/fr/docs/architecture/request-lifecycle/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin server and transfer implementation; Vix boundaries",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/architecture/resource-ownership/",
+      "section": "Architecture",
+      "title": "Resource ownership",
+      "source": "content/en/docs/architecture/resource-ownership.md",
+      "version": "0.1.0",
+      "source_sha256": "b0dd1244301540a6b8772957c2b80fa742c191cf0b143eaafc139dcb59e22052",
+      "fr_route": "/fr/docs/architecture/resource-ownership/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin server and transfer implementation; Vix boundaries",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/production/configuration/",
+      "section": "Production",
+      "title": "Configuration",
+      "source": "content/en/docs/production/configuration.md",
+      "version": "0.1.0",
+      "source_sha256": "1b9f4d95d2c9af29b0595921ea7183a6250b0a19e18ce7e077134a7faf79ca72",
+      "fr_route": "/fr/docs/production/configuration/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin ServerConfig.cpp; ConcurrentInternal.hpp; Vix HTTP limits",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/production/resource-limits/",
+      "section": "Production",
+      "title": "Resource limits",
+      "source": "content/en/docs/production/resource-limits.md",
+      "version": "0.1.0",
+      "source_sha256": "40bcf420b90e4dc8cd63979d728a8001cc0f9321490421c90a12398c8efac82d",
+      "fr_route": "/fr/docs/production/resource-limits/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin ServerConfig.cpp; ConcurrentInternal.hpp; Vix HTTP limits",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/production/timeouts/",
+      "section": "Production",
+      "title": "Timeouts",
+      "source": "content/en/docs/production/timeouts.md",
+      "version": "0.1.0",
+      "source_sha256": "b16fa59912103a66f1fe766afdc9c453414c09e0f1ce69a47e8e0af3ba1f3215",
+      "fr_route": "/fr/docs/production/timeouts/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin ServerConfig.cpp; ConcurrentInternal.hpp; Vix HTTP limits",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/production/graceful-shutdown/",
+      "section": "Production",
+      "title": "Shutdown",
+      "source": "content/en/docs/production/graceful-shutdown.md",
+      "version": "0.1.0",
+      "source_sha256": "503f86efccd6322437ea12d743fec97d211fced42885c56b8d657405e93cd7a8",
+      "fr_route": "/fr/docs/production/graceful-shutdown/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin ServerConfig.cpp; ConcurrentInternal.hpp; Vix HTTP limits",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/production/observability/",
+      "section": "Production",
+      "title": "Observability",
+      "source": "content/en/docs/production/observability.md",
+      "version": "0.1.0",
+      "source_sha256": "db060991ccc1e9de174f159a29a55123c373aecc5d023f9a7ce27a7469d8e96c",
+      "fr_route": "/fr/docs/production/observability/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin ServerConfig.cpp; ConcurrentInternal.hpp; Vix HTTP limits",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/production/deployment/",
+      "section": "Production",
+      "title": "Deployment and proxies",
+      "source": "content/en/docs/production/deployment.md",
+      "version": "0.1.0",
+      "source_sha256": "46b77e0cfa85e8e1230bc6a32616665622f995b34253aa8bd8b80b583d898aed",
+      "fr_route": "/fr/docs/production/deployment/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin ServerConfig.cpp; ConcurrentInternal.hpp; Vix HTTP limits",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/security/security-model/",
+      "section": "Security",
+      "title": "Security model",
+      "source": "content/en/docs/security/security-model.md",
+      "version": "0.1.0",
+      "source_sha256": "f9ab1487a6d56652eedc27a530cb048a69b74d94b30d1cd4463482a48b2730a7",
+      "fr_route": "/fr/docs/security/security-model/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin request, response and TLS integration; Vix TLS options",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/security/https/",
+      "section": "Security",
+      "title": "HTTPS",
+      "source": "content/en/docs/security/https.md",
+      "version": "0.1.0",
+      "source_sha256": "c8e8f5e68871c3132fc62e781c54dfcc92d1ff70d7f22a9fc6929a3c1d13a35d",
+      "fr_route": "/fr/docs/security/https/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin request, response and TLS integration; Vix TLS options",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/security/untrusted-input/",
+      "section": "Security",
+      "title": "Untrusted input",
+      "source": "content/en/docs/security/untrusted-input.md",
+      "version": "0.1.0",
+      "source_sha256": "dbc721008410181b3da50c1f56bdb58e8d77a572f94bce433a114d0e0d5cc77c",
+      "fr_route": "/fr/docs/security/untrusted-input/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin request, response and TLS integration; Vix TLS options",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/security/request-limits/",
+      "section": "Security",
+      "title": "Request limits",
+      "source": "content/en/docs/security/request-limits.md",
+      "version": "0.1.0",
+      "source_sha256": "f5e60a4dff604b332eaebe592e61cab30fcb802f8467e25a027f866ddf6e953d",
+      "fr_route": "/fr/docs/security/request-limits/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin request, response and TLS integration; Vix TLS options",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/security/authentication/",
+      "section": "Security",
+      "title": "Authentication",
+      "source": "content/en/docs/security/authentication.md",
+      "version": "0.1.0",
+      "source_sha256": "e19c14b2e3450606d94a6ba1893c19e62ad036d78748cc0dff66ec794125db81",
+      "fr_route": "/fr/docs/security/authentication/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin request, response and TLS integration; Vix TLS options",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    },
+    {
+      "route": "/docs/security/file-responses/",
+      "section": "Security",
+      "title": "File access",
+      "source": "content/en/docs/security/file-responses.md",
+      "version": "0.1.0",
+      "source_sha256": "946c2a368803101ae93e036c7c6cc63c1038ae43ecbc18e4d80475f804b2c5ef",
+      "fr_route": "/fr/docs/security/file-responses/",
+      "fr_status": "not translated",
+      "technical_source": "Registry-pin request, response and TLS integration; Vix TLS options",
+      "checks": [
+        "source and version review",
+        "internal links and anchors",
+        "SEO and sitemap",
+        "light and dark accessibility"
+      ]
+    }
+  ]
+}
